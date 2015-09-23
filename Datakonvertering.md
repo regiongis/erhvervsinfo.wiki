@@ -3,7 +3,7 @@
 Herunder gennemgås mulighederne for at flytte data fra PostGIS til ElasticSearch (ES), hvilket er nødvendigt for at visualisere i [Kibana](https://github.com/regiongis/regionaldata/wiki/kibana). Det er muligt at gøre i GeoCloud2 eller ved brug af GDAL's ogr2ogr.
 
 ### ogr2ogr
-ogr2ogr er et Open Source redskab, som kan flytte data mellem en lang række forskellige datakilder. Herunder ses et eksempel på hvordan data kan flyttes fra PostGIS til ElasticSearch med ogr2ogr.<br>
+ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række forskellige formater. Herunder ses et eksempel på hvordan data kan flyttes fra PostGIS til ElasticSearch med ogr2ogr.<br>
 
 `ogr2ogr -progress --config ES_OVERWRITE 1 --config ES_BULK 10000 --config ES_META mapping.json -f "ElasticSearch" http://localhost:9200 PG:"host=my_host port=5432 user=postgres dbname=my_db password=password" "my_postgistable" -nln thetable`<br>
 
