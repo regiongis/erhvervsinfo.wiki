@@ -1,0 +1,11 @@
+=== Velkommen til vores wiki! ===
+
+Her kan du læse mere om regionhovedstadens samarbejde om deling og visualisering af data på tværs af kommunegrænser. Herunder er de forskellige løsninger vi bruger listet:
+
+* [https://github.com/regiongis/regionaldata/wiki/kibana Kibana]
+* [https://github.com/regiongis/regionaldata/wiki/postgis PostGIS]
+* [https://github.com/regiongis/regionaldata/wiki/elasticsearch ElasticSearch]
+* [https://github.com/regiongis/regionaldata/wiki/geocloud2 GeoCloud2]
+
+
+
