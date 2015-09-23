@@ -6,4 +6,4 @@ Her kan du læse mere om Region Hovedstadens samarbejde om deling og visualiseri
 * [PostGIS](https://github.com/regiongis/regionaldata/wiki/postgis)
 * [ElasticSearch](https://github.com/regiongis/regionaldata/wiki/elasticsearch)
 * [GeoCloud2](https://github.com/regiongis/regionaldata/wiki/geocloud2)
-* [Konverter data](https://github.com/regiongis/regionaldata/wiki/konverterdata)
+* [Datakonvertering](https://github.com/regiongis/regionaldata/wiki/datakonvertering)
