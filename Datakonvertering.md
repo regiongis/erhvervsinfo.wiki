@@ -1,4 +1,4 @@
-# PostGIS => ElasticSearch
+## PostGIS => ElasticSearch
 
 Herunder gennemgås mulighederne for at flytte data fra PostGIS til ElasticSearch (ES), hvilket er nødvendigt for at visualisere i [Kibana](https://github.com/regiongis/regionaldata/wiki/kibana). Det er muligt at gøre i GeoCloud2 eller ved brug af GDAL's ogr2ogr.
 
