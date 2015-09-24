@@ -11,7 +11,8 @@ ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række
 `--config ES_BULK 10000` gør konverteringen af større datasæt hurtigere.<br>
 `--config ES_META mapping.json` her angives en fil hvor mapping opsættes i json format.<br>
 `--config ES_OVERWRITE 1` Overskriver indeks, hvis det allerede eksistere i ES.
-r
+<br>
+<br>
 **Dokumentation**<br>
 [ogr2ogr generelt](http://www.gdal.org/ogr2ogr.html)<br>
 [ElasticSearch driveren](http://www.gdal.org/drv_elasticsearch.html)<br>
