@@ -2,7 +2,7 @@
 
 Her kan du læse mere om Region Hovedstadens samarbejde om deling og visualisering af data på tværs af kommunegrænser. Samarbejdet er startet omkring erhvervssamarbejdet RH29, hvor flere kommuner vil bidrage til at udstille og bringe data i spil indefor erhvervsområdet.
 
-![server_host](https://cloud.githubusercontent.com/assets/10085155/10065338/a7c859d6-6284-11e5-8a39-1f3280c04bdf.png)
+![server_client](https://cloud.githubusercontent.com/assets/10085155/10083929/fd66fa74-6300-11e5-977c-be3202cf2792.png)
 
 ### Herunder er de forskellige løsninger vi bruger listet:
 * [Kibana](https://github.com/regiongis/regionaldata/wiki/kibana)
