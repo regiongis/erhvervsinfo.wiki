@@ -7,10 +7,10 @@ ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række
 
 `ogr2ogr -progress --config ES_OVERWRITE 1 --config ES_BULK 10000 --config ES_META mapping.json -f "ElasticSearch" http://localhost:9200 PG:"host=my_host port=5432 user=postgres dbname=my_db password=password" "my_postgistable" -nln thetable`<br>
 
-`-progress` viser status på hvor meget data, som er overført mens konverteringer i gang.<br>
-`--config ES_BULK 10000` gør konverteringen af større datasæt hurtigere.<br>
-`--config ES_META mapping.json` her angives en fil hvor mapping opsættes i json format.<br>
-`--config ES_OVERWRITE 1` Overskriver indeks, hvis det allerede eksistere i ES.
+`-progress` Viser status på hvor meget data, som er overført mens konverteringer i gang.<br>
+`--config ES_BULK 10000` Gør konverteringen af større datasæt hurtigere.<br>
+`--config ES_META mapping.json` Her angives en fil hvor mapping opsættes i json format.<br>
+`--config ES_OVERWRITE 1` Overskriver indeks, hvis det allerede eksisterer i ES.
 <br>
 <br>
 **Dokumentation**<br>
