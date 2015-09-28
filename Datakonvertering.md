@@ -20,4 +20,5 @@ ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række
 
 ###Indexering i ES i GeoCloud2 (GC2)
 I GC2 er der mulighed for at indeksere tabeller i ES. Det gøres i under "Database"-fanen hvor mapping og analyzers også kan opsættes inden indeksering laves.
- 
+
+###FME 
