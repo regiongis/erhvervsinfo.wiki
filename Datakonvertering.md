@@ -22,5 +22,5 @@ ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række
 I GC2 er der mulighed for at indeksere tabeller i ES. Det gøres i under "Database"-fanen hvor mapping og analyzers også kan opsættes inden indeksering laves.
 
 ##FME 
-Feature Manipulation Engine (FME) er software fra Safe, som kan læse og skrive i 300+ dataformater, som gør det rigtig godt til at flytte data i Postgresql database. Man kan bearbejde geodata på almindelig vis, berige data, lave joins og den slags. 
+Feature Manipulation Engine (FME) er software fra Safe, som kan læse og skrive i 300+ dataformater, som gør det rigtig godt til at flytte data i Postgresql database. Man kan bearbejde geodata på almindelig vis, berige data, lave joins og den slags.   
 Programmet er ikke kun til konvertering og bearbejdning af geodata, og kan uden problemer bruges til almindelig databearbejdning eller datavask af f.eks. excel filer eller kommasepererede filer (.csv).
