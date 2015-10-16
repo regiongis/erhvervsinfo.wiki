@@ -21,6 +21,9 @@ ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række
 ##Indexering i ES i GeoCloud2 (GC2)
 I GC2 er der mulighed for at indeksere tabeller i ES. Det gøres i under "Database"-fanen hvor mapping og analyzers også kan opsættes inden indeksering laves.
 
+#LOIS => PostgreSQL
+`C:\>ogr2ogr -overwrite -f PostgreSQL PG:"host=my_host port=5432 user=postgres dbname=my_db password=password" -lco SCHEMA=my_schema -nln tablename MSSQL:"server=server_nama;database=db_name;trusted_connection=yes;Tables=my_table"`
+
 ##FME 
 Feature Manipulation Engine (FME) er software fra Safe, som kan læse og skrive i 300+ dataformater, som gør det rigtig godt til at flytte data i Postgresql database. Man kan bearbejde geodata på almindelig vis, berige data, lave joins og den slags.   
 Programmet er ikke kun til konvertering og bearbejdning af geodata, og kan uden problemer bruges til almindelig databearbejdning eller datavask af f.eks. excel filer eller kommasepererede filer (.csv).
