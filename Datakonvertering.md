@@ -22,7 +22,7 @@ ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række
 I GC2 er der mulighed for at indeksere tabeller i ES. Det gøres i under "Database"-fanen hvor mapping og analyzers også kan opsættes inden indeksering laves.
 
 #LOIS => PostgreSQL
-Herunder ses ogr2ogr til at indlæse data fra SQL Server (LOIS) til PostgreSQL
+Herunder ses ogr2ogr til at indlæse data fra SQL Server (LOIS) til PostgreSQL<br>
 `ogr2ogr -overwrite -f PostgreSQL PG:"host=my_host port=5432 user=postgres dbname=my_db password=password" -lco SCHEMA=my_schema -nln tablename MSSQL:server=server_nama;database=db_name;trusted_connection=yes;Tables=my_table`
 
 ##FME 
