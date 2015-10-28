@@ -12,9 +12,9 @@ ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række
 `--config ES_META mapping.json` Her angives en fil hvor mapping opsættes i json format. [Se eksempel](https://github.com/regiongis/regionaldata/blob/master/es_mapping/cvr_mapping.json)<br>
 `--config ES_OVERWRITE 1` Overskriver indeks, hvis det allerede eksisterer i ES.<br>
 `-nln` Navngiv indekset i ES.<br>
-`-t_srs` Transformere koordinatsystemet for geometrierne. Kibana bruger EPSG: 4326.<br> 
+`-t_srs` Transformer koordinatsystemet for geometrierne. Kibana bruger EPSG: 4326.<br> 
 <br>
-Vær opmærksom på at datokolonner i PostgreSQL skal have det korrekte format for at indekseringen i ElasticSearch sker uden fejl. Hvis dato castes som timestamp `date::timestamp` i PostgreSQL-viewet opfylder det formateringen som ES kræver. 
+Vær opmærksom på at datokolonner i PostgreSQL skal have det korrekte format, for at indekseringen i ElasticSearch sker uden fejl. Hvis dato castes som timestamp `date::timestamp` i PostgreSQL-viewet, opfylder det formateringen, som ES kræver. 
 <br>
 <br>
 **Dokumentation**<br>
