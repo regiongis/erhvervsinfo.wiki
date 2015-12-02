@@ -23,7 +23,13 @@ Vær opmærksom på at datokolonner i PostgreSQL skal have det korrekte format, 
 [Understøttede vektorformater](http://www.gdal.org/ogr_formats.html)
 
 ##Indexering i ES i GeoCloud2 (GC2)
-I GC2 er der mulighed for at indeksere tabeller i ES. Det gøres i under "Database"-fanen hvor mapping og analyzers også kan opsættes inden indeksering laves.
+I GC2 er der mulighed for at indeksere tabeller i ES. Det gøres i under "Database"-fanen hvor mapping og analyzers også kan opsættes inden indeksering laves. Husk at sætte strings til `not_analyzed` under Index kolonnen, hvis attributterne ikke skal opbrydes i mindre bider. Dette er relevant når data skal visualiseres i Kibana for at sikre at f.eks. virksomhedsnavnet Novo Nordisk A/S ses som én samlet term. Som nævnt skal man være opmærksom på datoformatteringen. Her kan der i kolonnen Format angives datoformatet i [Java's format] (http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html). <br>
+`2001-12-31 23:59:59` har formatet `yyyy-MM-dd HH:mm:ss`
+
+![es_mapping_gc2](https://cloud.githubusercontent.com/assets/7534153/11526642/17a6465e-98dc-11e5-84f5-54c9f977c170.png)
+Når mapping er sat trykkes der på (Re)index in Elasticsearch. Dette kan tage lidt tid, hvis datasættet er stort, hvorefter der kommer en dialog boks op med oplysninger for indexeringen. Hvis `Errors: false` kommer frem kan der jubles.
+
+![index_dialog](https://cloud.githubusercontent.com/assets/7534153/11527070/fe117346-98de-11e5-8ec9-d5d8810968d2.png)
 
 #LOIS => PostgreSQL
 Herunder ses ogr2ogr til at indlæse data fra SQL Server (LOIS) til PostgreSQL<br>
