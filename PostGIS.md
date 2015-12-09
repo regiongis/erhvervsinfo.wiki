@@ -1,3 +1,3 @@
-Det er muligt at få login-oplysningerne til PostgreSQL så der kan forbindes til databasen fra f.eks. QGIS eller [pgAdmin III](http://www.pgadmin.org/). Ønsker I adgang så skriv til andb@balk.dk.
+Det er muligt at få login-oplysningerne til PostgreSQL så der kan forbindes til databasen fra f.eks. [QGIS](http://www.qgis.org) eller [pgAdmin III](http://www.pgadmin.org/). Ønsker I adgang så skriv til andb@balk.dk.
 
 Se dokumentation for [PostgreSQL](http://www.postgresql.org/docs/9.3/static/index.html)/[PosGIS](http://postgis.net/docs/manual-2.0/)
