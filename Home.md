@@ -1,4 +1,4 @@
-# Velkommen til vores wiki!
+# Velkommen til jeres wiki!
 
 Her kan du læse mere om Region Hovedstadens samarbejde om deling og visualisering af data på tværs af kommunegrænser. Samarbejdet er startet omkring erhvervssamarbejdet RH29, hvor flere kommuner vil bidrage til at udstille og bringe data i spil indefor erhvervsområdet.
 
