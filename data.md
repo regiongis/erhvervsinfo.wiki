@@ -1,9 +1,9 @@
 ## CVR
-De åbne data fra CVR er udgangspunktet for samarbejdet mellem kommuner. Produktionsenheder trækkes første hverdag i måneden fra LOIS-databasen og indlæses i PostgreSQL på fællesserveren. Herunder ses feltfoklaringer for produktionsenheder taget fra Virk.dk: <br>
+De åbne data fra CVR er udgangspunktet for samarbejdet mellem kommunerne. Produktionsenheder trækkes første hverdag i måneden fra LOIS-databasen og indlæses i PostgreSQL på fællesserveren. Herunder ses feltfoklaringer for produktionsenheder taget fra Virk.dk: <br>
 [Dokumentation for CVR-data](https://hjaelp.virk.dk/sites/default/files/feltforklaringer_0.pdf)
 
 ## Andre data
-CVR data kan beriges med oplysninger fra frie data taget fra Plansystem.dk og GeoDanmark. Det kan blandt andet bestemmes om virksomhederne ligger indenfor erhvervsområder, forurenet jord eller forskellige bebyggelsestyper. Kom gerne med forslag til andre til andre rumlige analyser til daniel.arnason@egekom.dk eller andb@balk.dk
+CVR data kan beriges med oplysninger fra åbne data taget fra Plansystem.dk og GeoDanmark. Det kan blandt andet bestemmes om virksomhederne ligger indenfor erhvervsområder, forurenet jord eller forskellige bebyggelsestyper. Kom gerne med forslag til andre rumlige analyser til daniel.arnason@egekom.dk eller andb@balk.dk
 
 ## Afstandsberegning
-Afstanden mellem virksomheder og forskellige POI (Motorvej, hospital m.m.) er beregnet på vejnettet ved brug af [Gis Groups](http://www.gisgroup.dk/) ruteberegnings plugin til QGIS.
+Afstanden mellem virksomheder og forskellige POI (Motorvej, skov, offentlig transport m.m.) er beregnet på vejnettet ved brug af [Gis Groups](http://www.gisgroup.dk/) ruteberegnings plugin til QGIS.
