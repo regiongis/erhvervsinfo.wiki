@@ -1,5 +1,5 @@
 ## CVR
-De frie data fra CVR er udgangspunktet for samarbejdet mellem kommuner. Produktionsenheder trækkes første hverdag i måneden fra LOIS-databasen og indlæses i PostgreSQL på fællesserveren. Herunder ses feltfoklaringer for produktionsenheder taget fra Virk.dk: <br>
+De åbne data fra CVR er udgangspunktet for samarbejdet mellem kommuner. Produktionsenheder trækkes første hverdag i måneden fra LOIS-databasen og indlæses i PostgreSQL på fællesserveren. Herunder ses feltfoklaringer for produktionsenheder taget fra Virk.dk: <br>
 [Dokumentation for CVR-data](https://hjaelp.virk.dk/sites/default/files/feltforklaringer_0.pdf)
 
 ## Andre data
