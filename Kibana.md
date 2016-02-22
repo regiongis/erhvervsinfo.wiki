@@ -4,5 +4,16 @@ Kibana minder om Business Intelligence redskaber til at visualisere data på for
 
 Du finder link til Kibana [her](http://kibana.drayton.mapcentia.com)
 
-### Dokumentation
+##Søgning af fritekst
+Der kan søges efter 
+
+key:
+
+AND
+OR
+`[tal TO tal]` f.eks `properties.hovedbranche_kode: [260000 TO 270000]`
+
+[Se brachekoder her](http://www.dst.dk/da/Statistik/dokumentation/Nomenklaturer/DB)
+
+## Dokumentation
 [Kibana dokumentation](https://www.elastic.co/guide/en/kibana/current/)
