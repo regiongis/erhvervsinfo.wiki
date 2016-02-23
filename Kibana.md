@@ -10,8 +10,8 @@ Kibana har indbygget et søgefelt som er tilgængeligt i Discover, Visualize og 
 Branchekoder i intervallet 260000 (26.00.00) til 270000 (27.00.00):<br> 
 `properties.hovedbranche_kode: [260000 TO 270000]`
 
-Kommunekode 151 og hovedbrancherne Computerprogrammering eller Frisørsaloner:<br>
-`properties.kommune_kode: 151 AND (properties.hovedbranche_tekst: "Computerprogrammering" OR properties.hovedbranche_tekst: "Frisørsaloner")`
+Hovedbrancherne Computerprogrammering eller Frisørsaloner i Ballerup Kommune:<br>
+`properties.kommunenavn: "Ballerup Kommune" AND (properties.hovedbranche_tekst: "Computerprogrammering" OR properties.hovedbranche_tekst: "Frisørsaloner")`
 
 ## Dokumentation
 [Kibana dokumentation](https://www.elastic.co/guide/en/kibana/current/)
