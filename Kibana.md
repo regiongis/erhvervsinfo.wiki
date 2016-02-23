@@ -7,7 +7,11 @@ Du finder link til Kibana [her](http://kibana.drayton.mapcentia.com)
 ##Søgning
 Kibana har indbygget et søgefelt som er tilgængeligt i Discover, Visualize og Dashbord fanerne, hvor det er muligt at filtrere på data ved at bruge [Lucenes syntaks](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Herunder er der eksempler på filtreringer:
 
+Branchekoder i intervallet 260000 (26.00.00) til 270000 (27.00.00):<br> 
 `properties.hovedbranche_kode: [260000 TO 270000]`
+
+Kommunekode 151 og hovedbrancherne Computerprogrammering eller Frisørsaloner:<br>
+`properties.kommune_kode: 151 AND (properties.hovedbranche_tekst: "Computerprogrammering" OR properties.hovedbranche_tekst: "Frisørsaloner")`
 
 ## Dokumentation
 [Kibana dokumentation](https://www.elastic.co/guide/en/kibana/current/)
