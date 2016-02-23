@@ -4,16 +4,10 @@ Kibana minder om Business Intelligence redskaber til at visualisere data på for
 
 Du finder link til Kibana [her](http://kibana.drayton.mapcentia.com)
 
-##Søgning af fritekst
-Der kan søges efter 
+##Søgning
+Kibana har indbygget et søgefelt som er tilgængeligt i Discover, Visualize og Dashbord fanerne, hvor det er muligt at filtrere på data ved at bruge [Lucenes syntaks](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Herunder er der eksempler på filtreringer:
 
-key:
-
-AND
-OR
-`[tal TO tal]` f.eks `properties.hovedbranche_kode: [260000 TO 270000]`
-
-[Se brachekoder her](http://www.dst.dk/da/Statistik/dokumentation/Nomenklaturer/DB)
+`properties.hovedbranche_kode: [260000 TO 270000]`
 
 ## Dokumentation
 [Kibana dokumentation](https://www.elastic.co/guide/en/kibana/current/)
