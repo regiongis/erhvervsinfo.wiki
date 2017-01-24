@@ -32,6 +32,10 @@ Når mapping er sat trykkes der på (Re)index in Elasticsearch. Dette kan tage l
 
 ![index_dialog](https://cloud.githubusercontent.com/assets/7534153/11527070/fe117346-98de-11e5-8ec9-d5d8810968d2.png)
 
+###CURL
+Ved store tabeller kan indexering i ES med fordel laves med CURL, så overførselen ikke fejler pga. browser timeout m.v.
+`curl -u <user>:<password> -i "http://drayton.mapcentia.com/api/v1/elasticsearch/river/ballerup/cvr/cvr_prod_enhed_geo?key=02a241f8f3dd4606b7d6c2c90c9ca012"`
+
 #LOIS => PostgreSQL
 Herunder ses ogr2ogr til at indlæse data fra SQL Server (LOIS) til PostgreSQL<br>
 `ogr2ogr -overwrite -f PostgreSQL PG:"host=my_host port=5432 user=postgres dbname=my_db password=password" -lco SCHEMA=my_schema -nln tablename MSSQL:server=server_name;database=db_name;trusted_connection=yes;Tables=my_table`
