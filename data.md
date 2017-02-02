@@ -12,7 +12,7 @@ Vi har lavet <br>
 ###Videnserhverv
 `Her er en syntaks`
 ###LIFE-science
-`Her er en syntaks`
+`properties.hovedbranche_kode: [210000 TO 219999] OR properties.hovedbranche_kode: 7211 or properties.hovedbranche_kode: 266010 OR properties.hovedbranche_kode: 266090 OR properties.hovedbranche_kode: 325000`
 
 ## Andre data
 CVR data kan beriges med oplysninger fra åbne data taget fra Plansystem.dk og GeoDanmark. Det kan blandt andet bestemmes om virksomhederne ligger indenfor erhvervsområder, forurenet jord eller forskellige bebyggelsestyper. Kom gerne med forslag til andre rumlige analyser til daniel.arnason@egekom.dk eller andb@balk.dk
