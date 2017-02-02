@@ -7,6 +7,13 @@ Vær opmærksom på at brancheklassifikationen (DB07) ændres/opdateres med jæv
 Pdf-version [her](http://www.dst.dk/Site/Dst/Udgivelser/GetPubFile.aspx?id=11119&sid=helepubl)<br>
 Søg efter brancher hos [erhvervsstyrelsen](https://indberet.virk.dk/integration/180027)
 
+## Analyse og filtrering
+Vi har lavet 
+Videnserhverv
+`Her er en syntaks`
+LIFE-science
+`Her er en syntaks`
+
 ## Andre data
 CVR data kan beriges med oplysninger fra åbne data taget fra Plansystem.dk og GeoDanmark. Det kan blandt andet bestemmes om virksomhederne ligger indenfor erhvervsområder, forurenet jord eller forskellige bebyggelsestyper. Kom gerne med forslag til andre rumlige analyser til daniel.arnason@egekom.dk eller andb@balk.dk
 
