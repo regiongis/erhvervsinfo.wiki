@@ -1,0 +1,1 @@
+På denne side lægges dokumentation for de analyser der er udgangspunkt for Kibana-dashboards.
