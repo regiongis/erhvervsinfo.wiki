@@ -10,3 +10,5 @@ Life science-virksomheder er defineret som virksomheder med:
 <br/>
 Elasticsearch-forespørgsel ser sådan ud:<br/>
 properties.hovedbranche_kode: [210000 TO 219999] OR properties.hovedbranche_kode: 7211 or properties.hovedbranche_kode: 266010 OR properties.hovedbranche_kode: 266090 OR properties.hovedbranche_kode: 325000<br/>
+<br/>
+DASHboard findes her: [Life-Science Dashboard](http://kibana.drayton.mapcentia.com/goto/36d77985a3154b07e0eb6022a15c4875)
