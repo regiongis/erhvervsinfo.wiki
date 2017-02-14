@@ -9,3 +9,4 @@ Life science-virksomheder er defineret som virksomheder med:
 *     32.50.00 Fremstilling af medicinske og dentale instrumenter samt udstyr hertil.<br/>
 <br/>
 Elasticsearch-forespørgsel ser sådan ud:<br/>
+properties.hovedbranche_kode: [210000 TO 219999] OR properties.hovedbranche_kode: 7211 or properties.hovedbranche_kode: 266010 OR properties.hovedbranche_kode: 266090 OR properties.hovedbranche_kode: 325000<br/>
