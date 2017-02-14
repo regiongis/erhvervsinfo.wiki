@@ -1,6 +1,6 @@
 På denne side lægges dokumentation for de analyser der er udgangspunkt for Kibana-dashboards.
 
-**Analyse af LIFE-Science segmentet.**
+**Analyse af LIFE-Science segmentet.**<br/>
 Life science-virksomheder er defineret som virksomheder med:
 *     Branchekode 21 Fremstilling af farmaceutiske råvarer og farmaceutiske præparater
 *     7211 Forskning og eksperimentel udvikling inden for bioteknologi
