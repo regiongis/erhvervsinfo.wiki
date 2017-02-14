@@ -12,3 +12,4 @@
 * [Data](https://github.com/regiongis/regionaldata/wiki/data)
 * [Datakonvertering](https://github.com/regiongis/regionaldata/wiki/datakonvertering)
 * [Dataarkitektur](https://github.com/regiongis/regionaldata/wiki/dataarkitektur)
+* [Analyser](https://github.com/regiongis/regionaldata/wiki/Analyser)
