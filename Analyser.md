@@ -6,5 +6,6 @@ Life science-virksomheder er defineret som virksomheder med:
 *     7211 Forskning og eksperimentel udvikling inden for bioteknologi
 *     26.60.10 Fremstilling af høreapparater og dele hertil
 *     26.60.90 Fremstilling af bestrålingsudstyr og elektromedicinsk og elektroterapeutisk udstyr
-*     32.50.00 Fremstilling af medicinske og dentale instrumenter samt udstyr hertil.
-
+*     32.50.00 Fremstilling af medicinske og dentale instrumenter samt udstyr hertil.<br/>
+<br/>
+Elasticsearch-forespørgsel ser sådan ud:<br/>
