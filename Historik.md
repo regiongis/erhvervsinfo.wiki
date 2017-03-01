@@ -1,1 +1,27 @@
-# Henning og jespers dokumentation
+# Dokumentation af historik på CVR data
+
+Der er to sideløbende spor der skal bidrage med historiske data. Det første henter noSQL data fra Erhvervsstyrelsens system-til-system adgang for CVR data, og overfører disse til en Postgres database. Det andet spor laver løbende dumps af LIFA's database der indeholder det aktuelle og præcise antal ansatte for en produktionsenhed. Over tid vil dette kunne sammensættes til en database med historik over antal ansatte.
+
+## Data fra Erhvervsstyrelsens system-til-system adgang
+Erhvervsstyrelsen stiller data fra CVR, Det Centrale Virksomhedsregister, til rådighed. Ved at benytte Erhvervsstyrelsens system-til-system-adgang er det muligt at tilgå historiske CVR-data, eksempelvis virksomhedernes antal af ansatte (dog kun i intervaller) og tidligere adresser, samt i hvilken periode en adresse har været gyldig. 
+
+Erhvervsstyrelsen stiller disse data til rådighed i en Elasticsearch-database med JSON-dokumenter. 
+
+Erhvervsstyrelsens egen dokumentation for data i system-til-system-adgangen findes [her](https://data.virk.dk/sites/default/files/cvr-indeks_data_katalog-v73-20161024_1431.docx). 
+
+Opslag i Elasticsearch-databasen kan endvidere automatiseres med Python vha. biblioteket [elasticsearch-dsl](http://elasticsearch-dsl.readthedocs.io/en/latest/index.html), hvilket gør det nemmere at udtrække bestemte data for en stor mængde virksomheder. Et eksempel på dette ses i python scriptet [json_downloader.py](https://github.com/regiongis/regionaldata/blob/master/historik/json_downloader.py)
+
+### Databasens indhold og opbygning
+
+Erhvervsstyrelsens Elasticsearch-database indeholder informationer om virksomheder, produktions-enheder (p-enheder) og deltagere. Alle virksomheder i databasen har et CVR-nummer og mindst ét p-nummer for hver fysisk beliggenhed, hvorfra virksomheden driver virksomhed. Én virksomhed kan derfor have flere p-numre. Eksempelvis har Dansk Supermarked A/S kun ét CVR-nummer, men en p-enhed for både Bilka i Odense, Bilka i Ishøj og så videre. På samme måde har LEO PHARMA ét CVR-nummer, men en p-enhed for både LEO PHARMA A/S i Ballerup og LEO PHARMA A/S i Esbjerg. 
+
+Deltagere er ejere i personligt ejede virksomheder, dvs. enkeltmandsvirksomheder og interessenter i interessentskaber.  
+
+Hver virksomhed, p-enhed og deltager har en række attributter i databasen. For virksomheder og p-enheder er dette blandt andet antal ansatte, ”aarsbeskaeftigelse”, og adresse, ”beliggenhedsadresse”. 
+
+Erhvervsstyrelsen stiller endvidere en datamodel til rådighed, som er en skabelon over databasens opbygning. En guide til at finde datamodellen kan findes [her](http://datahub.virk.dk/dataset/system-til-system-adgang-til-cvr-data) (under **Søgning i data**). Modellen er meget brugbar til at danne sig et overblik over hvilke attributter, det er muligt at hente ned, men den er også rimeligt omfattende. For at overskueliggøre hvilke attributter der har historik kan python scriptet [json_structure.py](https://github.com/regiongis/regionaldata/blob/master/historik/json_structure.py) anvendes.
+
+
+## Data fra løbende dumps af LIFA's database
+LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og produktionsenheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database. Målet er at disse dumps med tiden vil kunne sammensættes til en database med historik over det præcise antal ansatte. Der er endnu ikke nogen systematiseret måde til at tilgå disse data og følge udviklingen.
+
