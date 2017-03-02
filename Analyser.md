@@ -1,6 +1,6 @@
 På denne side lægges dokumentation for de analyser der er udgangspunkt for Kibana-dashboards og faste udtræk.
 # Flyttemønstre
-Historikken i CVR-registret kan bruges til at se flyttemønstre for produktionsenheder. Der kan f.eks. udtrækkes fraflyttere, tilflyttere samt nystartede og ophørte virksomheder.
+Historikken i CVR-registret kan bruges til at se flyttemønstre for produktionsenheder. Der kan f.eks. udtrækkes fraflyttere, tilflyttere samt nystartede og ophørte virksomheder. Se eksempel på SQL [her](https://github.com/regiongis/regionaldata/blob/master/sql/flyttemoenstre.sql)
 
 
 # Analyse af LIFE-Science segmentet
