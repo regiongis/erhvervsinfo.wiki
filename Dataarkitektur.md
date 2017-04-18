@@ -5,6 +5,9 @@ Den første hver måned tilføjes et dump af CVR produktionsenheder som datostem
 `refresh materialized view data.cvr_lokalplan_vedtaget;`<br>
 `refresh materialized view data.cvr_region;`<br>
 `refresh materialized view kibana.cvr_prod_beriget;`<br>
+<br>
+<br>
+Herefter skal data skydes over i ElasticSearch
 
 # Todo
 * Designe og reorganisere strukturen for den relationelle database
