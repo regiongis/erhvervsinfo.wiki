@@ -10,3 +10,6 @@ Her kan du læse mere om Region Hovedstadens samarbejde om deling og visualiseri
 * [ElasticSearch](https://github.com/regiongis/regionaldata/wiki/elasticsearch)
 * [GeoCloud2](https://github.com/regiongis/regionaldata/wiki/geocloud2)
 * [Datakonvertering](https://github.com/regiongis/regionaldata/wiki/datakonvertering)
+
+### Ønsker til udvikling
+Vi bruger [Trello](https://trello.com/b/OP0ZqCmd/erhvervsdata)
