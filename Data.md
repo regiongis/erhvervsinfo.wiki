@@ -22,3 +22,12 @@ CVR data kan beriges med oplysninger fra åbne data taget fra Plansystem.dk og G
 
 ## Afstandsberegning
 Afstanden mellem virksomheder og forskellige POI (Motorvej, skov, offentlig transport m.m.) er beregnet på vejnettet ved brug af [Gis Groups](http://www.gisgroup.dk/) ruteberegnings plugin til QGIS.
+
+## CVR-data - P-numre
+Erhvervsstyrelsen fortæller nedenstående omkring eventuel ændring af p-numre ved f.eks. ændring af virksomhedsform:
+ 
+Svaret er at ved f.eks. ændring fra personligt ejet virksomhed til APS, vil der ske en ændring af både CVR-nr og P-nr.
+Der bevares altså ingen historik dér. 
+Til gengæld vil CVR-nr ikke ændres hvis man omdanner et A/S til APS…
+ 
+Vi kan læse mere på https://erhvervsstyrelsen.dk/cvr-numre-p-numre-og-se-numre
