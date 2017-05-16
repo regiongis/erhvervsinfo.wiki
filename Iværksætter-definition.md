@@ -4,15 +4,15 @@ Iværksætter definition, som en del kommuner opfatter en iværksætter
 
 **De mest relevante virksomhedsformer**
 
-10 Enkeltmandsvirksomhed
-15 Personligt ejet Mindre Virksomhed
-60 Aktieselskab
-80 Anpartsselskab
-81 Iværksætterselskab
-280 Øvrige virksomhedsformer
-290 SE-selskab
-291 Filial af SE-selskab
-990 Uoplyst virksomhedsform
+10 Enkeltmandsvirksomhed,
+15 Personligt ejet Mindre Virksomhed,
+60 Aktieselskab,
+80 Anpartsselskab,
+81 Iværksætterselskab,
+280 Øvrige virksomhedsformer,
+290 SE-selskab,
+291 Filial af SE-selskab,
+990 Uoplyst virksomhedsform,
 
 **Måske nogle andre kommuner vil medtage?:**
 
