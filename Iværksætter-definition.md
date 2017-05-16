@@ -1,6 +1,6 @@
 Iværksætter definition, som en del kommuner opfatter en iværksætter
 ------------------------------------------------------------------------
-* livsforloeb_startdato = 3 år tilbage
+*** livsforloeb_startdato = 3 år tilbage**
 
 **De mest relevante virksomhedsformer**
 10 Enkeltmandsvirksomhed
