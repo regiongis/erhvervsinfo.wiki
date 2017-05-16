@@ -3,6 +3,7 @@ Iværksætter definition, som en del kommuner opfatter en iværksætter
 *** livsforloeb_startdato = 3 år tilbage**
 
 **De mest relevante virksomhedsformer**
+
 10 Enkeltmandsvirksomhed
 15 Personligt ejet Mindre Virksomhed
 60 Aktieselskab
@@ -14,6 +15,7 @@ Iværksætter definition, som en del kommuner opfatter en iværksætter
 990 Uoplyst virksomhedsform
 
 **Måske nogle andre kommuner vil medtage?:**
+
 30 Interessentskab
 40 Kommanditselskab
 45 Medarbejderinvesteringsselskab
@@ -23,6 +25,7 @@ Iværksætter definition, som en del kommuner opfatter en iværksætter
 130 Andelsselskab (-forening)
 
 **Ikke relevante:**
+
 20 Dødsbo
 50 Partrederi
 110 Forening
