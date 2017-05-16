@@ -14,7 +14,7 @@ Iværksætter definition, som en del kommuner opfatter en iværksætter
 291 Filial af SE-selskab,
 990 Uoplyst virksomhedsform,
 
-**Måske nogle andre kommuner vil medtage?:**
+**Måske nogle andre kommuner vil medtage?**
 
 30 Interessentskab,
 40 Kommanditselskab,
