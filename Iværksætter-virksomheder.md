@@ -1,4 +1,4 @@
-Iværksætter definition, som en del kommuner opfatter en iværksætter
+Iværksætter definition, som en del kommuner opfatter en IVS
 ------------------------------------------------------------------------
 *** livsforloeb_startdato = 3 år tilbage**
 
