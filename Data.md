@@ -32,4 +32,5 @@ CVR data kan beriges med oplysninger fra åbne data taget fra Plansystem.dk og G
 ## Afstandsberegning
 Afstanden mellem virksomheder og forskellige POI (Motorvej, skov, offentlig transport m.m.) er beregnet på vejnettet ved brug af [Gis Groups](http://www.gisgroup.dk/) ruteberegnings plugin til QGIS.
 
-
+## Brug af data
+Ved anvendelse og videregivelse af CVR-data er reguleret i [CVR-loven](https://www.retsinformation.dk/forms/r0710.aspx?id=27293)
