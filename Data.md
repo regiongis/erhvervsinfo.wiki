@@ -8,7 +8,8 @@ Vær opmærksom på at brancheklassifikationen (DB07) ændres/opdateres med jæv
 Pdf-version [her](http://www.dst.dk/Site/Dst/Udgivelser/GetPubFile.aspx?id=11119&sid=helepubl)<br>
 Søg efter brancher hos [erhvervsstyrelsen](https://indberet.virk.dk/integration/180027)<br>
 #### Brancheinddelinger
-Her er en oversigt over NACE-koder og DB07, og DB07 og Danmarks Statistiks inddeling i 36 brancher
+Her er en oversigt over NACE-koder og DB07, og DB07 og Danmarks Statistiks inddeling i 36 brancher<br/>
+https://github.com/regiongis/erhvervsdata/files/1035753/Db07_struktur-.2016.1.xlsx<br/>
 ### P-numre
 Erhvervsstyrelsen fortæller nedenstående omkring eventuel ændring af p-numre ved f.eks. ændring af virksomhedsform:
  
