@@ -34,8 +34,8 @@ Afstanden mellem virksomheder og forskellige POI (Motorvej, skov, offentlig tran
 
 ## Brug af data
 Anvendelse og videregivelse af CVR-data er reguleret i [CVR-loven](https://www.retsinformation.dk/forms/r0710.aspx?id=27293) - specielt bør følgende iagttages, mine highlights:
-§ 18. 
-Enhver kan fra Det Centrale Virksomhedsregister få adgang til de grunddata, der er optaget i registret, med de undtagelser og på de betingelser, der er nævnt i stk. 2-8.
+§ 18. <br/>
+Enhver kan fra Det Centrale Virksomhedsregister få adgang til de grunddata, der er optaget i registret, med de undtagelser og på de betingelser, der er nævnt i stk. 2-8.<br/>
 Stk. 2. **CPR-nummer må ikke videregives til private**.<br/>
 Stk. 3. Erhvervs- og Selskabsstyrelsen kan i øvrigt fastsætte regler om, i hvilket omfang oplysning om navnet på en fuldt ansvarlig deltager, der er en fysisk person, samt hvorvidt og i hvilket omfang oplysning om dennes private bopæl kan videregives til private.<br/>
 Stk. 4. Oplysninger om stilling, navn og adresse på personer omfattet af stk. 3 skal til enhver tid fremgå af Erhvervs- og Selskabsstyrelsens edb-informationssystem, medmindre Erhvervs- og Selskabsstyrelsen træffer anden beslutning. Dette gælder både i aktive og hævede virksomheder.<br/>
