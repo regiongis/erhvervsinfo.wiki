@@ -33,7 +33,7 @@ CVR data kan beriges med oplysninger fra åbne data taget fra Plansystem.dk og G
 Afstanden mellem virksomheder og forskellige POI (Motorvej, skov, offentlig transport m.m.) er beregnet på vejnettet ved brug af [Gis Groups](http://www.gisgroup.dk/) ruteberegnings plugin til QGIS.
 
 ## Brug af data
-Anvendelse og videregivelse af CVR-data er reguleret i [CVR-loven](https://www.retsinformation.dk/forms/r0710.aspx?id=27293) - specielt bør følgende iagttages, mine highlights:
+Anvendelse og videregivelse af CVR-data er reguleret i [CVR-loven](https://www.retsinformation.dk/forms/r0710.aspx?id=27293) - specielt bør følgende iagttages, mine highlights:<br/>
 § 18. <br/>
 Enhver kan fra Det Centrale Virksomhedsregister få adgang til de grunddata, der er optaget i registret, med de undtagelser og på de betingelser, der er nævnt i stk. 2-8.<br/>
 Stk. 2. **CPR-nummer må ikke videregives til private**.<br/>
