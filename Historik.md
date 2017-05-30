@@ -23,5 +23,8 @@ Erhvervsstyrelsen stiller endvidere en datamodel til rådighed, som er en skabel
 
 
 ## Data fra løbende dumps af LIFA's database
-LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og produktionsenheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database. Målet er at disse dumps med tiden vil kunne sammensættes til en database med historik over det præcise antal ansatte. Der er endnu ikke nogen systematiseret måde til at tilgå disse data og følge udviklingen.
+LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og produktionsenheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database. Målet er at disse dumps med tiden vil kunne sammensættes til en database med historik over det præcise antal ansatte. 
+
+# Systematisk opbygning af databasen
+Databasen er baseret på udtræk af LIFA's data, som er tilføjet bagudrettede data fra Erhvervssyrelsen. Der hentes automatisk et dump af LIFA's data cirka en gang om måneden. Det første af disse dumps udgør "kernen" i databasen, idet det er basis for den såkaldte stamtabel, hvortil tabeller med historik er knyttet.
 
