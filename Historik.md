@@ -27,11 +27,15 @@ LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomhed
 
 # Systematisk opbygning af databasen
 Databasen er baseret på udtræk af LIFA's data, som er tilføjet bagudrettede data fra Erhvervssyrelsen. Der hentes automatisk et dump af LIFA's data cirka en gang om måneden. Det første af disse dumps udgør "kernen" i databasen, idet det er basis for den såkaldte stamtabel, hvortil tabeller med historik er knyttet. Hvis det første dump bliver lavet 1. januar vil situationen se således ud:
+
 ![](https://cloud.githubusercontent.com/assets/6793349/26584234/68c248d4-4548-11e7-886a-a569634bd2c2.png)
+
 Data i historiktabellerne kommer fra Erhvervstyrelsen via python-scriptet indlaes_cvr_i_db.py.
 
 Når det næste dump laves (f.eks. 1. februar) ser situationen således ud:
+
 ![](https://cloud.githubusercontent.com/assets/6793349/26584436/072449fa-4549-11e7-8573-fa3f7dca7bd3.png)
+
 Data i stamtabellen bliver overskrevet i det nye dump, men pNumre som er udgået, får lov at blive. 
 
 Historiktabllerne opdateres nu, så alle ændringer siden første dump nu afsepjles i historiktabellerne.
