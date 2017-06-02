@@ -51,7 +51,7 @@ Historik-tabellerne indeholder blandt andet kolonner med p-nummer og indlæsning
 | ... | ... | ... |
 
 
-
+<br>
 Nedenstående diagram illustrerer databasens opbygning:
 
 ![](https://cloud.githubusercontent.com/assets/6793349/26727896/a9325618-47a8-11e7-8c43-ceef14d2893b.png)
