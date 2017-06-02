@@ -8,15 +8,7 @@ I denne nærværende dokumentation beskrives det, hvordan de historiske data er 
 
 Der er to sideløbende spor, der bidrager med historiske erhvervsdata. Det første henter noSQL data fra Erhvervsstyrelsens system-til-system adgang og overfører disse til en Postgres-database. Det andet spor laver løbende dumps af LIFA's database og derved danner historik, som indeholder det aktuelle og præcise antal ansatte for virksomhederne (produktionsenhederne). Derpå kan de to spor kobles sammen til én samlet database, som bagudrettet indeholder de data, der er tilgængelige fra Erhvervsstyrelsens database, og som fremadrettet indeholder adresser, hovedbrancher og det præcise antal ansatte over tid for de enkelte p-enheder. 
 
-## Data fra Erhvervsstyrelsens system-til-system adgang
-Erhvervsstyrelsen stiller data fra CVR, Det Centrale Virksomhedsregister, til rådighed. Ved at benytte Erhvervsstyrelsens system-til-system-adgang er det muligt at tilgå historiske CVR-data, eksempelvis virksomhedernes antal af ansatte (dog kun i intervaller) og tidligere adresser, samt i hvilken periode en adresse har været gyldig. I registeret findes data også på produktionsenheds-niveau. 
-
-Erhvervsstyrelsen stiller disse data til rådighed i en Elasticsearch-database med JSON-dokumenter. 
-
-Erhvervsstyrelsens egen dokumentation for data i system-til-system-adgangen findes [her](https://data.virk.dk/sites/default/files/cvr-indeks_data_katalog-v73-20161024_1431.docx). 
-
-Opslag i Elasticsearch-databasen kan endvidere automatiseres med Python vha. biblioteket [elasticsearch-dsl](http://elasticsearch-dsl.readthedocs.io/en/latest/index.html), hvilket muliggør udtrækning bestemte data for en stor mængde virksomheder. Data overføres til den lokale postgresdatabase med scriptet [indlaes_cvr_i_db.py](https://github.com/regiongis/erhvervsdata/blob/master/historik/indlaes_cvr_i_db.py).
-Dette script skal kun køres en gang, så ligger alle historiske data i databasen (scriptet skriver alle data ind, pånær de allernyeste, da det antages at de allerede findes korrekt i LIFA's data).
+Data skal lægges lokalt i en postgres database, konfigureret med tabellerne defineret i scriptet [create_tables.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/create_tables.sql)
 
 ### Databasens indhold og opbygning
 
@@ -28,9 +20,21 @@ Hver virksomhed, p-enhed og deltager har en række attributter i databasen. For 
 
 Erhvervsstyrelsen stiller endvidere en datamodel til rådighed, som er en skabelon over databasens opbygning. En guide til at finde datamodellen kan findes [her](http://datahub.virk.dk/dataset/system-til-system-adgang-til-cvr-data) (under **Søgning i data**). Modellen er meget brugbar til at danne sig et overblik over hvilke attributter, det er muligt at hente ned, men den er også ganske omfattende. For at overskueliggøre hvilke attributter der har historik kan python-scriptet [json_structure.py](https://github.com/regiongis/regionaldata/blob/master/historik/json_structure.py) anvendes.
 
+## Data fra Erhvervsstyrelsens system-til-system adgang
+Erhvervsstyrelsen stiller data fra CVR, Det Centrale Virksomhedsregister, til rådighed. Ved at benytte Erhvervsstyrelsens system-til-system-adgang er det muligt at tilgå historiske CVR-data, eksempelvis virksomhedernes antal af ansatte (dog kun i intervaller) og tidligere adresser, samt i hvilken periode en adresse har været gyldig. I registeret findes data også på produktionsenheds-niveau. 
+
+Erhvervsstyrelsen stiller disse data til rådighed i en Elasticsearch-database med JSON-dokumenter. 
+
+Erhvervsstyrelsens egen dokumentation for data i system-til-system-adgangen findes [her](https://data.virk.dk/sites/default/files/cvr-indeks_data_katalog-v73-20161024_1431.docx). 
+
+Opslag i Elasticsearch-databasen kan endvidere automatiseres med Python vha. biblioteket [elasticsearch-dsl](http://elasticsearch-dsl.readthedocs.io/en/latest/index.html), hvilket muliggør udtrækning bestemte data for en stor mængde virksomheder. Data overføres til den lokale postgresdatabase med scriptet [indlaes_cvr_i_db.py](https://github.com/regiongis/erhvervsdata/blob/master/historik/indlaes_cvr_i_db.py).
+Dette script skal kun køres en gang, så ligger alle historiske data i databasen (scriptet skriver alle data ind, pånær de allernyeste, da det antages at de allerede findes korrekt i LIFA's data).
+
+
+
 
 ## Data fra løbende dumps af LIFA's database
-LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og p-enheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database, som kan sammensættes, hvilket over tid vil generere historik for det faktiske antal ansatte. 
+LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og p-enheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database, som kan sammensættes, hvilket over tid vil generere historik for det faktiske antal ansatte. Hver gang der er lavet et nyt dump skal funktionen cvr.update_tables() køres. Funktionen er defineret i [update_tables_function.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function.sql).
 
 # Systematisk opbygning af databasen
 Databasen er baseret på udtræk af LIFA's data, som er tilføjet historiske data fra Erhvervssyrelsen. Der hentes automatisk et dump af LIFA's data cirka en gang om måneden. Det første af disse dumps udgør "kernen" i databasen, idet det er basis for en stamtabel, hvortil tabeller med historik er knyttet. Hvis det første dump bliver lavet 1. januar vil situationen se således ud:
