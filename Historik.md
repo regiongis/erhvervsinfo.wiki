@@ -50,8 +50,12 @@ Historik-tabellerne indeholder blandt andet kolonner med p-nummer og indlæsning
 | 12345678 | 1/3-2017 | 7 |
 | ... | ... | ... |
 
+Nedenstående diagram illustrerer databasens opbygning:
 
-## Løbende opdatering af database med historik for erhvervsdata
+![](https://cloud.githubusercontent.com/assets/6793349/26727896/a9325618-47a8-11e7-8c43-ceef14d2893b.png)
+
+
+## Løbende opdatering af databasen
 
 Hvis det første dump bliver lavet 1. januar vil situationen se således ud:
 
