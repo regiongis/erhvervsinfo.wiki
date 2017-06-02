@@ -4,7 +4,7 @@ Formålet med at rekvirere historiske erhvervsdata er at danne et overblik over 
 
 Selve rammen for projektet og tilvejebringelsen af de historiske erhvervsdata er beskrevet [her](https://github.com/regiongis/erhvervsdata/blob/master/historik/Dokumentation%20af%20historik.docx).
 
-I nedenstående dokumentation beskrives det specifikt, hvordan de historiske data er tilvejebragt, dvs. selve dataflowet. 
+I denne nærværende dokumentation beskrives det, hvordan de historiske data er tilvejebragt, og hvordan historikken bliver genereret fremadrettet. Dokumentationen her beskriver altså selve dataflowet for databasen med historiske erhvervsdata. 
 
 Der er to sideløbende spor, der bidrager med historiske erhvervsdata. Det første henter noSQL data fra Erhvervsstyrelsens system-til-system adgang og overfører disse til en Postgres-database. Det andet spor laver løbende dumps af LIFA's database og derved danner historik, som indeholder det aktuelle og præcise antal ansatte for virksomhederne (produktionsenhederne). Derpå kan de to spor kobles sammen til én samlet database, som bagudrettet indeholder de data, der er tilgængelige fra Erhvervsstyrelsens database, og som fremadrettet indeholder adresser, hovedbrancher og det præcise antal ansatte over tid for de enkelte p-enheder. 
 
