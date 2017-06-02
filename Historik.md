@@ -15,7 +15,8 @@ Erhvervsstyrelsen stiller disse data til rådighed i en Elasticsearch-database m
 
 Erhvervsstyrelsens egen dokumentation for data i system-til-system-adgangen findes [her](https://data.virk.dk/sites/default/files/cvr-indeks_data_katalog-v73-20161024_1431.docx). 
 
-Opslag i Elasticsearch-databasen kan endvidere automatiseres med Python vha. biblioteket [elasticsearch-dsl](http://elasticsearch-dsl.readthedocs.io/en/latest/index.html), hvilket muliggør udtrækning bestemte data for en stor mængde virksomheder. Et eksempel på dette ses i python scriptet [json_downloader.py](https://github.com/regiongis/regionaldata/blob/master/historik/json_downloader.py)
+Opslag i Elasticsearch-databasen kan endvidere automatiseres med Python vha. biblioteket [elasticsearch-dsl](http://elasticsearch-dsl.readthedocs.io/en/latest/index.html), hvilket muliggør udtrækning bestemte data for en stor mængde virksomheder. Data overføres til den lokale postgresdatabase med scriptet [indlaes_cvr_i_db.py](https://github.com/regiongis/erhvervsdata/blob/master/historik/indlaes_cvr_i_db.py).
+Dette script skal kun køres en gang, så ligger alle historiske data i databasen (scriptet skriver alle data ind, pånær de allernyeste, da det antages at de allerede findes korrekt i LIFA's data).
 
 ### Databasens indhold og opbygning
 
