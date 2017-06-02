@@ -2,7 +2,7 @@
 
 Formålet med at rekvirere historiske erhvervsdata er at danne et overblik over erhvervslivets udvikling bagudrettet. De historiske data omfatter virksomhedernes adresser, hovedbranche og antal ansatte (år og kvartal) fordelt på produktionsenheder (p-enheder). 
 
-Selve rammen for projektet og tilvejebringelsen af de historiske erhvervsdata er beskrevet i [her](https://github.com/regiongis/erhvervsdata/blob/master/historik/Dokumentation%20af%20historik.docx).
+Selve rammen for projektet og tilvejebringelsen af de historiske erhvervsdata er beskrevet [her](https://github.com/regiongis/erhvervsdata/blob/master/historik/Dokumentation%20af%20historik.docx).
 
 I nedenstående dokumentation beskrives det specifikt, hvordan de historiske data er tilvejebragt, dvs. selve dataflowet. 
 
