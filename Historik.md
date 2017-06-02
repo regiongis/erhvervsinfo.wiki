@@ -10,7 +10,7 @@ Der er to sideløbende spor, der bidrager med historiske erhvervsdata. Det førs
 
 Data skal lægges lokalt i en postgres database, konfigureret med tabellerne defineret i scriptet [create_tables.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/create_tables.sql)
 
-### Databasens indhold og opbygning
+## Indhold og opbygning af Erhvervsstyrelsens database
 
 Erhvervsstyrelsens Elasticsearch-database indeholder informationer om virksomheder, p-enheder og deltagere. Alle virksomheder i databasen har et CVR-nummer og mindst ét p-nummer for hver fysisk beliggenhed, hvorfra virksomheden driver virksomhed. Én virksomhed kan derfor have flere p-numre. Eksempelvis har Dansk Supermarked A/S kun ét CVR-nummer, men en p-enhed for både Bilka i Odense, Bilka i Ishøj og så videre. På samme måde har LEO PHARMA ét CVR-nummer, men en p-enhed for både LEO PHARMA A/S i Ballerup og LEO PHARMA A/S i Esbjerg. 
 
@@ -36,8 +36,24 @@ Dette script skal kun køres en gang, så ligger alle historiske data i database
 ## Data fra løbende dumps af LIFA's database
 LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og p-enheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database, som kan sammensættes, hvilket over tid vil generere historik for det faktiske antal ansatte. Hver gang der er lavet et nyt dump skal funktionen cvr.update_tables() køres. Funktionen er defineret i [update_tables_function.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function.sql).
 
-# Systematisk opbygning af databasen
-Databasen er baseret på udtræk af LIFA's data, som er tilføjet historiske data fra Erhvervssyrelsen. Der hentes automatisk et dump af LIFA's data cirka en gang om måneden. Det første af disse dumps udgør "kernen" i databasen, idet det er basis for en stamtabel, hvortil tabeller med historik er knyttet. Hvis det første dump bliver lavet 1. januar vil situationen se således ud:
+
+## Opbygning af database med historik for erhvervsdata
+
+Databasen er baseret på udtræk af LIFA's data, som er tilføjet historiske data fra Erhvervssyrelsen. Der hentes automatisk et dump af LIFA's data cirka en gang om måneden. Det første af disse dumps udgør "kernen" i databasen, idet det er basis for en stamtabel, hvortil tabeller med historik er knyttet. Ud fra LIFAs data genereres således stamtabel, som er et øjebliksbillede af virksomhederne. Databasen består derudover af yderligere én tabel for hver attribut, der genereres historik for, hvilket vil sige adresser, hovedbranche og antal ansatte (år og kvartal). 
+
+Historik-tabellerne indeholder blandt andet kolonner med p-nummer og indlæsningsdato for uden selve ”indholdet” såsom hovedbranche, hovedbranchekode etc. Tabellerne har et forskelligt antal kolonner, fx har adresse-tabellen også kolonner med den geokodede adresse. Indlæsningsdatoen angiver den dato, hvorfra den givne adresse, hovedbranche og antal ansatte er gældende. Har en p-enhed eksempelvis hørt til på 4 forskellige adresser, så vil p-enheden have 4 rækker i tabellen med adresse-historik. Hvis p-enheden med pNummer 12345678 f.eks. har haft 5 ansatte 1/1-2017 og 7 ansatte 1/3-2017, vil der i tabellen ’antal ansatte’ være følgende rækker:
+
+|p-nummer | Indlæsningsdato | Antal ansatte |
+|--- | --- | --- |
+| ... | ... | ... |
+| 12345678 | 1/1-2017 | 5 |
+| 12345678 | 1/3-2017 | 7 |
+| ... | ... | ... |
+
+
+## Løbende opdatering af database med historik for erhvervsdata
+
+Hvis det første dump bliver lavet 1. januar vil situationen se således ud:
 
 ![](https://cloud.githubusercontent.com/assets/6793349/26584234/68c248d4-4548-11e7-886a-a569634bd2c2.png)
 
@@ -49,8 +65,7 @@ Når det næste dump laves (f.eks. 1. februar) ser situationen således ud:
 
 Data i stamtabellen bliver overskrevet i det nye dump, men pNumre som er udgået, får lov at blive. 
 
-Historiktabllerne opdateres nu, så alle ændringer siden første dump nu afsepjles i historiktabellerne.
+Historiktabllerne opdateres nu, så alle ændringer siden første dump nu afspejles i historiktabellerne.
 Således fortsætter processen:
 
 ![](https://cloud.githubusercontent.com/assets/6793349/26584703/044f1420-454a-11e7-8a0e-ec6b6a24f32f.png) 
-
