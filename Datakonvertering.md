@@ -16,7 +16,7 @@ Når mapping er sat trykkes der på (Re)index in Elasticsearch. Dette kan tage l
 
 ### CURL
 Ved store tabeller kan indexering i ES med fordel laves med CURL, så overførselen ikke fejler pga. browser timeout m.v.
-`curl -u <user>:<password> -i "http://drayton.mapcentia.com/api/v1/elasticsearch/river/ballerup/cvr/cvr_prod_enhed_geo?key=02a241f8f3dd4606b7d6c2c90c9ca012"`
+`curl -u <user>:<password> -i "http://drayton.mapcentia.com/api/v1/elasticsearch/river/ballerup/kibana/cvr_prod_beriget?key=02a241f8f3dd4606b7d6c2c90c9ca012"`
 
 ## ogr2ogr
 ogr2ogr er et Open Source redskab, som kan konvertere geodata til en lang række forskellige formater. ogr2ogr  følger med QGIS og kommandoerne kan der skydes af i OSGeo4W Shell, som kommer med installationen i Windows. Herunder ses et eksempel på hvordan data kan flyttes fra PostGIS til ElasticSearch med ogr2ogr. <br>
