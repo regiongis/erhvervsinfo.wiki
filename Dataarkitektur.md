@@ -1,4 +1,4 @@
-# Historik og materializered views
+# Automatisk Refresh Materializered views og Elasticsearch indexering 
 Den første hver måned tilføjes et dump af CVR produktionsenheder som datostemples. Efter dette skal views opdateres i følgende rækkefølge så de nyeste data bliver tilgængelig i f.eks. Kibana:
 <br>
 `refresh materialized view cvr.cvr_prod_nyeste;`<br>
