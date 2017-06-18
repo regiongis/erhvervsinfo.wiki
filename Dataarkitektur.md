@@ -31,7 +31,7 @@ kibana.cvr_prod_beriget
 Herfter kan der opsættes cronjob som opdaterer views og indekserer i Elasticsearch efter data fra LIFA A/S er konverteret til PostgreSQL databasen.<br>
 
 ``00 22 01 * * /home/gis/scripts/ballerup/materialized_view/drayton/refresh_drayton.sh``<br>
-``00 23 01 * * curl -u user:pw -i "http://drayton.mapcentia.com/api/v1/elasticsearch/river/ballerup/kibana/cvr_prod_beriget?key=02a241f8f3dd4606b7d6c2c90c9ca012"``
+``00 23 01 * * curl -u user:pw -i "http://drayton.mapcentia.com/api/v1/elasticsearch/river/ballerup/kibana/cvr_prod_beriget?key=API_KEY"``
 
 # Todo
 * Designe og reorganisere strukturen for den relationelle database
