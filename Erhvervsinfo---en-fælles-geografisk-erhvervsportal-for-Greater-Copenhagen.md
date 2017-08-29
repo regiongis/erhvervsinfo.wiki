@@ -26,14 +26,14 @@ rumlige analyser – f.eks. Plansystem.dk og GeoDanmark. Det kan blandt andet
 bestemmes om virksomhederne ligger indenfor erhvervsområder, forurenet jord eller
 forskellige bebyggelsestyper. 
 
-##Hvem står bag portalen?
+## Hvem står bag portalen?
 
 En række kommuner i hovedstadområdet har i fællesskab udviklet løsningen: Gladsaxe,
 Høje-Taastrup, Ishøj, Egedal, Ballerup, Frederikssund, Gribskov og Rødovre.
 Løsningen er udarbejdet af geodatamedarbejdere med involvering af medarbejdere
 indenfor erhvervsområdet. 
 
-##Hvad er omkostningerne?
+## Hvad er omkostningerne?
 
 Løsningen er Open source og CVR data er gratis data. Da der ikke er en leverandør bag
 løsningen, er vilkårene for det bedste udbytte, at man som bruger selv er opsøgende
@@ -42,7 +42,7 @@ i det faglige netværk omkring anvendelse og udvikling af løsningen. I den enke
 kan det således være nyttigt at knytte dialog og samarbejde mellem geodata- og
 erhvervsenheden for at komme godt i gang. 
 
-##Hvorfor denne løsning?
+## Hvorfor denne løsning?
 
 Der har ikke været adgang til et system, der giver et samlet dataoverblik over den enkelte
 kommunes erhvervssammensætning og branchestruktur på tværs af den samlede
@@ -55,7 +55,7 @@ Portalen er et initiativ i regi af ”Greater Copenhagen”, hvor fælles erhver
 er et indsatspunkt i oplæg til fokuseret lokal erhvervsservice i Greater Copenhagen, der blev
 vedtaget af KKR Hovedstaden og Sjælland i september 2016. 
 
-##Hvem kan anvende portalen?
+## Hvem kan anvende portalen?
 
 Portalen kan anvendes frit af alle i kommunerne. Den kan anvendes både i den lokale og
 specialiserede erhvervsservice. Portalen er til brug for medarbejdere i kommunerne og
@@ -65,14 +65,14 @@ Medarbejderne i den lokale og specialiserede erhvervsservice (herunder væksthus
 Copenhagen Capacity, EU kontorerne og klyngeaktører) vil med adgang til bedre
 erhvervsdata opnå styrket videngrundlag til det strategiske arbejde med erhvervsservice.
 
-##Hvordan kommer jeg i gang med at anvende løsningen? 
+## Hvordan kommer jeg i gang med at anvende løsningen? 
 
 Du finder løsningen ved at følge dette link:
 http://kibana.drayton. mapcentia.com/goto/ 60555a6a54143dc67a69e1a3ece3e6 a3
 User: hrks
 Password: cay6Hepe
 
-##Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
+## Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
 
 Dokumentation af løsning og datagrundlag er beskrevet i en Wki på internettet. Den
 indeholder en række uddybende beskrivelser af teknisk karakter omkring database, services
