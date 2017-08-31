@@ -1,4 +1,6 @@
-# Overblik og introduktion til muligheder og anvendelse
+# Erhvervsinfo en fælles geografisk erhvervsportal for Greater Copenhagen
+
+## Overblik og introduktion til muligheder og anvendelse
 
 ## Hvad er Erhvervsinfo portalen?
 
