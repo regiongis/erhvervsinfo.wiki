@@ -1,7 +1,10 @@
 ### Bruger
+
 * [Om løsningen](https://github.com/regiongis/regionaldata/wiki)
 * Kibana vejledning
 * ...
+
+***
 
 ### Teknik
 **Løsninger**
