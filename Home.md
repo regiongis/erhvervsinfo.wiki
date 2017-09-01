@@ -31,7 +31,7 @@ forskellige bebyggelsestyper.
 ## Hvem står bag portalen?
 
 En række kommuner i hovedstadområdet har i fællesskab udviklet løsningen: Gladsaxe,
-Høje-Taastrup, Ishøj, Egedal, Ballerup, Frederikssund, Gribskov og Rødovre.
+Høje-Taastrup, Ishøj, Egedal, Ballerup, Frederikssund, Furesø, Gribskov og Rødovre.
 Løsningen er udarbejdet af geodatamedarbejdere med involvering af medarbejdere
 indenfor erhvervsområdet. 
 
