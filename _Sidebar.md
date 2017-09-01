@@ -1,5 +1,9 @@
-**[Startside](https://github.com/regiongis/regionaldata/wiki)**
+### Bruger
+* [Om løsningen](https://github.com/regiongis/regionaldata/wiki)
+* Kibana vejledning
+* ...
 
+### Teknik
 **Løsninger**
 <br>
 * [Kibana](https://github.com/regiongis/regionaldata/wiki/kibana)
