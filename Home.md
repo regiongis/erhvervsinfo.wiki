@@ -2,6 +2,8 @@
 
 ## Overblik og introduktion til muligheder og anvendelse
 
+![](https://www.elastic.co/assets/bltd813198e87d94819/Screen-Shot-2014-12-15-at-12.28.30-PM.png)
+
 ## Hvad er Erhvervsinfo portalen?
 
 Portalen er udviklet i et open source-system, der kobler åbne og frie **CVR-data** med andre relevante datasæt, så man brugervenligt kan se og trække oplysninger om et områdes erhvervssammensætning og branchestruktur. 
