@@ -72,7 +72,7 @@ erhvervsdata opnå styrket videngrundlag til det strategiske arbejde med erhverv
 ## Hvordan kommer jeg i gang med at anvende løsningen? 
 
 Du finder løsningen ved at følge dette link:
-http://kibana.drayton.mapcentia.com/goto/ 60555a6a54143dc67a69e1a3ece3e6 a3
+http://kibana.drayton.mapcentia.com/goto/60555a6a54143dc67a69e1a3ece3e6a3
 
 
 ## Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
