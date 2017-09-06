@@ -71,9 +71,7 @@ erhvervsdata opnå styrket videngrundlag til det strategiske arbejde med erhverv
 
 ## Hvordan kommer jeg i gang med at anvende løsningen? 
 
-Du finder løsningen ved at følge dette link:
-http://kibana.drayton.mapcentia.com/goto/9dc5ea266d3fd63c0255cb15ceb87907
-
+Du finder løsningen ved at dette **[Link](https://regiongis.github.io/erhvervsinfo/)**
 
 ## Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
 
