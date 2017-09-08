@@ -88,7 +88,7 @@ Den fælles fokuseret erhvervsindsats i ”Greater Copenhagen”.
 
 # Velkommen til jeres wiki!
 
-Her kan du læse mere om Region Hovedstadens samarbejde om deling og visualisering af data på tværs af kommunegrænser. Samarbejdet er startet omkring erhvervssamarbejdet RH29, hvor flere kommuner vil bidrage til at udstille og bringe data i spil indefor erhvervsområdet.
+Her kan du læse mere om det fælles kommunale samarbejde i Region Hovedstaden om deling og visualisering af data på tværs af kommunegrænser. Samarbejdet er startet omkring erhvervssamarbejdet RH29, hvor flere kommuner vil bidrage til at udstille og bringe data i spil indefor erhvervsområdet.
 
 ![server_client](https://cloud.githubusercontent.com/assets/10085155/10137727/57f83136-65fb-11e5-8a2d-2a6452728cdf.png)
 
