@@ -7,3 +7,7 @@
 ### Ishøj Kommune, Henrik Hedelund, 9hh@ishoj.dk      
 
 ### Hovedstads Kommunernes Kortsamarbejde, HRKS, lainis@hrks.dk
+
+### Ballerup Kommune, Lars Dalgaard, ldg@balk.dk
+
+### Ballerup Kommune, Anders Barfod, andb@balk.dk
