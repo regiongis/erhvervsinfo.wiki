@@ -1,4 +1,5 @@
 # Erhvervsinfo en fælles geografisk erhvervsportal for Greater Copenhagen
+Her kan du læse mere om det fælles kommunale samarbejde i Region Hovedstaden om deling og visualisering af data på tværs af kommunegrænser. Samarbejdet er startet omkring erhvervssamarbejdet RH29, hvor flere kommuner vil bidrage til at udstille og bringe data i spil indefor erhvervsområdet.
 
 ## Overblik og introduktion til muligheder og anvendelse
 
@@ -86,9 +87,7 @@ Kontakt din lokale geodatamedarbejder for hjælp til at komme i gang
 Løsningen er udviklet som en del af fælles værktøjer til understøtte
 Den fælles fokuseret erhvervsindsats i ”Greater Copenhagen”. 
 
-# Velkommen til jeres wiki!
-
-Her kan du læse mere om det fælles kommunale samarbejde i Region Hovedstaden om deling og visualisering af data på tværs af kommunegrænser. Samarbejdet er startet omkring erhvervssamarbejdet RH29, hvor flere kommuner vil bidrage til at udstille og bringe data i spil indefor erhvervsområdet.
+## Teknisk setup
 
 ![server_client](https://cloud.githubusercontent.com/assets/10085155/10137727/57f83136-65fb-11e5-8a2d-2a6452728cdf.png)
 
