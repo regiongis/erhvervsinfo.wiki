@@ -4,11 +4,11 @@ Kibana minder om Business Intelligence redskaber til at visualisere data på for
 
 Du finder link til Kibana [her](http://kibana.drayton.mapcentia.com)
 
-##Åben et Dashboard
+## Åben et Dashboard
 Tryk på Dashboard-fanen og derefter mappen oppe i højre hjørne. Der er lavet en del forskellige dashboards, så søg evt. efter RH29 og find tre demo-dashboards.<br>
 ![aaben_dashboard](https://cloud.githubusercontent.com/assets/7534153/13631758/9c74b54e-e5e6-11e5-92ef-e261334bb89e.png)
 
-##Søgning
+## Søgning
 Kibana har indbygget et søgefelt som er tilgængeligt i Discover, Visualize og Dashbord fanerne, hvor det er muligt at filtrere på data ved at bruge [Lucenes syntaks](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Herunder er der eksempler på filtreringer:
 
 Branchekoder i intervallet 260000 (26.00.00) til 270000 (27.00.00):<br> 
