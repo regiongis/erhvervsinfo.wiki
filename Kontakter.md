@@ -1,13 +1,17 @@
-### Egedal Kommune, Daniel Árnason,  daniel.arnason@egekom.dk
+# Arbejdsgruppe
+| Kommune | Navn | Mail |
+| --- | --- | --- |
+| Egedal | Daniel Árnason | daniel.arnason@egekom.dk |
+| Gladsaxe | Pia Jakobsen | tmfpja@gladsaxe.dk |
+| Høje-Tåstrup | Per Boesen | perboes@htk.dk |
+| Ishøj | Henrik Hedelund | 9hh@ishoj.dk |
+| HRKS | Laila Nissen | lainis@hrks.dk |
+| Ballerup | Anders Barfod | andb@balk.dk |
+| Ballerup | Lars Dalgaard | ldg@balk.dk |
 
-### Gladsaxe Kommune, Pia Jakobsen, tmfpja@gladsaxe.dk
-
-### Høje-Tåstrup Kommune,  Per Boesen, perboes@htk.dk
-
-### Ishøj Kommune, Henrik Hedelund, 9hh@ishoj.dk      
-
-### Hovedstads Kommunernes Kortsamarbejde, HRKS, lainis@hrks.dk
-
-### Ballerup Kommune, Lars Dalgaard, ldg@balk.dk
-
-### Ballerup Kommune, Anders Barfod, andb@balk.dk
+# Brugere
+| Kommune | Navn | Mail |
+| --- | --- | --- |
+| Brøndby | Niels Drewes | niedr@brondby.dk |
+| Allerød | Henrik Ørum Svendsen | hesv@alleroed.dk |
+| Ringkøbing-Skjern | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
