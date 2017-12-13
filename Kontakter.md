@@ -16,3 +16,4 @@
 | Allerød | Henrik Ørum Svendsen | hesv@alleroed.dk |
 | Ringkøbing-Skjern | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
 | Lyngby-Taarbæk | Sendegeya Magloire | maglo@ltk.dk |
+| Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
