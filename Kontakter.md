@@ -5,7 +5,7 @@
 | Gladsaxe | Pia Jakobsen | tmfpja@gladsaxe.dk |
 | Høje-Tåstrup | Per Boesen | perboes@htk.dk |
 | Ishøj | Henrik Hedelund | 9hh@ishoj.dk |
-| HRKS | Laila Nissen | lainis@hrks.dk |
+| HRKS | Laila Nissen | lainis@gladsaxe.dk |
 | Ballerup | Anders Barfod | andb@balk.dk |
 | Ballerup | Lars Dalgaard | ldg@balk.dk |
 
