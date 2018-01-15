@@ -5,7 +5,7 @@
 | Gladsaxe | Pia Jakobsen | tmfpja@gladsaxe.dk |
 | Høje-Tåstrup | Per Boesen | perboes@htk.dk |
 | Ishøj | Henrik Hedelund | 9hh@ishoj.dk |
-| HRKS | Laila Nissen | lainis@gladsaxe.dk |
+| GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
 | Ballerup | Anders Barfod | andb@balk.dk |
 | Ballerup | Lars Dalgaard | ldg@balk.dk |
 
@@ -17,3 +17,4 @@
 | Ringkøbing-Skjern | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
 | Lyngby-Taarbæk | Sendegeya Magloire | maglo@ltk.dk |
 | Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
+| GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
