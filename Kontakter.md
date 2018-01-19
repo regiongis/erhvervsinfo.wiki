@@ -18,3 +18,4 @@
 | Lyngby-Taarbæk | Sendegeya Magloire | maglo@ltk.dk |
 | Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
 | GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
+| Herlev | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
