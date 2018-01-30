@@ -20,6 +20,6 @@
 | GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
 | Herlev | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
 | Odense| Peter Jørgensen | mail |
-| Gribskov| Hans Henrik | mail |
+| Gribskov| Hans Henrik Stiboldt Truelsen | hhstr@gribskov.dk |
 | Ballerup | Sune Kaspar Testrup-Friis | sunt@balk.dk |
 | Ballerup | Mette Bjørn-Andersen | mebj@balk.dk |
