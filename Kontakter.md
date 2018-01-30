@@ -19,3 +19,7 @@
 | Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
 | GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
 | Herlev | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
+| Odense| Peter Jørgensen | mail |
+| Gribskov| Hans Henrik | mail |
+| Ballerup | Sune Kaspar Testrup-Friis | sunt@balk.dk |
+| Ballerup | Mette Bjørn-Andersen | mebj@balk.dk |
