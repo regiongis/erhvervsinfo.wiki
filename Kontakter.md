@@ -24,3 +24,4 @@
 | Ballerup | Sune Kaspar Testrup-Friis | sunt@balk.dk |
 | Ballerup | Mette Bjørn-Andersen | mebj@balk.dk |
 | Rødovre | Christian Helring Andersen | cn19928@rk.dk |
+| Rudersdal | Trine Louring | tnie@rudersdal.dk |
