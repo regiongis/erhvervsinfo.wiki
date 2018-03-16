@@ -107,4 +107,4 @@ SELECT COUNT(*), indlaest_dato FROM cvr.cvr_prod_enhed_geo GROUP BY indlaest_dat
 
 Når man har været alle datoerne igennem er alle data genindlæst i historiktabellerne. Derpå køres scriptet "materialized_view.sql" for at oprette de materialized views.
 
-Nu er alle data genindlæst, og de holdes opdaterede ved at køre funktionerne "update_tables_function_*.sql", som dels genindlæser data fra den seneste dump dato og opdaterer de materialized views. Vil man ikke opdatere databasen med funktionen bruges blot scriptet "update_tables_*.sql".
+Nu er alle data genindlæst, og de holdes opdaterede ved at køre funktionerne "update_tables_function_\*.sql", som dels genindlæser data fra den seneste dump dato og opdaterer de materialized views. Vil man ikke opdatere databasen med funktionen bruges blot scriptet "update_tables_\*.sql".
