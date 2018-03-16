@@ -97,13 +97,13 @@ Det skal understreges, at det er **meget vigtigt** ikke at komme til at droppe e
 
 Hvis man sletter historik-tabellerne skal man oprette dem igen, det gøres ved at køre de tre scripts "create_tables_prod.sql", "create_tables_jur.sql" og "create_tables_fad.sql", som vi linker til ovenfor og som findes som filer på nærværende GitHub. Vil man ændre i tabellernes struktur, så er det i disse scripts, man skal skrive ændringerne. Scriptene opretter stamtabellerne og de respektive historik-tabeller. 
 
-Efter scriptene er kørt skal man genindlæse data fra datadumps til stamtabellerne og historik-tabellen. Dette gøres med scriptene "update_tables_prod.sql", "update_tables_jur.sql" og "update_tables_fad.sql". Bemærk, at disse scripts findes i to udgaver, hhv. "update_tables_*.sql" og "update_tables_function_*.sql". Når man genindlæser data på ny er det nemmest at bruge førstnævnte, dvs. scriptet, som ikke har "function" i sit navn. 
+Efter scriptene er kørt skal man genindlæse data fra datadumps til stamtabellerne og historik-tabellen. Dette gøres med scriptene "update_tables_prod.sql", "update_tables_jur.sql" og "update_tables_fad.sql". Bemærk, at disse scripts findes i to udgaver, hhv. "update_tables_\*.sql" og "update_tables_function_\*.sql". Når man genindlæser data på ny er det nemmest at bruge førstnævnte, dvs. scriptet, som ikke har "function" i sit navn. 
 
 Når man kører et script for at genindlæse data skal man manuelt ændre de datoer, som man indlæser, så man først indlæser den ældste dato, derpå den næstældste og så videre. Det gør man for at sikre, at alle p-numre, juridiske enheder og deltagere læses med i historikken. Nogle p-numre har eksempelvis et kort liv i kun én måned, og dem ønsker vi stadig skal indgå i databasen. 
 
 Datoerne skal ændres to steder. Når man sætter datoen til den ældste dato gøres det i scriptet "update_tables_prod.sql" i linjerne 109 og 229, hvor man fjerner "--" i begge linjer. Derpå kører man hele scriptet. Når det har kørt færdigt efter noget minutter, så tilføjer man igen "--" til linjerne 109 og 219, og fjerner dem fra linjerne 110 og 230, og kører hele scriptet igen - og så fremdeles. Det gøres, indtil man har været alle datoerne igennem, som findes i dump data. Processen er den samme for de to scripts "update_tables_jur.sql" og "update_tables_fad.sql". En oversigt over datoerne i dump data for produktionsenhederne kan findes med querien:
 
-SELECT COUNT(*), indlaest_dato FROM cvr.cvr_prod_enhed_geo GROUP BY indlaest_dato;
+SELECT COUNT(\*), indlaest_dato FROM cvr.cvr_prod_enhed_geo GROUP BY indlaest_dato;
 
 Når man har været alle datoerne igennem er alle data genindlæst i historiktabellerne. Derpå køres scriptet "materialized_view.sql" for at oprette de materialized views.
 
