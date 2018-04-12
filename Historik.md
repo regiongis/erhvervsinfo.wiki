@@ -110,4 +110,5 @@ Når man har været alle datoerne igennem er alle data genindlæst i historiktab
 Nu er alle data genindlæst, og de holdes opdaterede ved at køre funktionerne "update_tables_function_\*.sql", som dels genindlæser data fra den seneste dump dato og opdaterer de materialized views. Vil man ikke opdatere databasen med funktionen bruges blot scriptet "update_tables_\*.sql".
 
 ## Cronjob for opdatering af historik tabeller
-Der opsat cronjob på Ballerups GIS server som en gang om ugen kører [update funktion](https://github.com/regiongis/erhvervsinfo/blob/master/historik/update_tables_prod.sql) så historikken for CVR produktionsenheder dannes.
+Der opsat cronjob på Ballerups GIS server som to gange om måneden kører [update funktionen](https://github.com/regiongis/erhvervsinfo/blob/master/historik/update_tables_prod.sql) så historikken for CVR produktionsenheder dannes. Følgende kommando bruges i crontab:
+`0 6 2,16 * * psql -h drayton.mapcentia.com -p 5432 -d ballerup -U gc2 -c "SELECT cvr.update_tables_prod();"`
