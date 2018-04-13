@@ -1,7 +1,8 @@
 ### Bruger
 
 * [Om løsningen](https://github.com/regiongis/regionaldata/wiki)
-* [Kontakter](https://github.com/regiongis/erhvervsinfo/wiki/Kontakter) 
+* [Kontakter](https://github.com/regiongis/erhvervsinfo/wiki/Kontakter)
+* [Disclaimer](https://github.com/regiongis/erhvervsinfo/wiki/Disclaimer_CVR)  
 * ...
 
 ***
