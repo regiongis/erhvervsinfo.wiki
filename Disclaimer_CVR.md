@@ -5,3 +5,5 @@ Information trukket fra Erhvervsinfo bør således ikke benyttes til at beskrive
 Årsagerne til afvigelser mellem CVR og erhvervsstatistikkerne og flere, herunder bl.a.:
 * Ikke alle virksomheder indberetter kvartalsmæssigt til e-indkomst (små virksomheder indberetter årligt eller halvårligt). e-indkomst indberetninger gælder desuden kun lønmodtagere og er opgjort efter udbetalte timer (og derefter omregnet til ansatte ud fra en 37t norm).
 * P-nummer beskæftigelse vil ofte være angivet i intervaller, som omregnes til en gennemsnitsværdi (fx er 20-49 ansatte = 35, etc.). Beskæftigelsen på p-numre vil desuden oftest vedrøre antal personer og ikke antal årsværk. Der vil ofte være stor afvigelse mellem disse.
+
+_under udarbejdelse_
