@@ -1,4 +1,4 @@
-Da data i Erhvervsinfo-portalen er baseret på CVR, kan virksomhedsdata derfor ikke aggregeres med samme validitet, som erhvervsstatistikkerne (den generelle firmastatistik, regnskabsstatistikken, momsstatistikken, erhvervsdemografien, iværksætterdatabasen) fra Danmarks Statistik, der samkører flere forskellige datakilder.
+Da data i Erhvervsinfo-portalen er baseret på CVR, kan virksomhedsdata derfor ikke aggregeres med samme validitet, som erhvervsstatistikkerne (_den generelle firmastatistik_, _regnskabsstatistikken_, _momsstatistikken_, _erhvervsdemografien_, _iværksætterdatabasen_) fra Danmarks Statistik, der samkører flere forskellige datakilder.
 
 Information trukket fra Erhvervsinfo bør således ikke benyttes til at beskrive de overordnede tendenser på kommunalt, regionalt eller nationalt niveau. Omvendt kan Erhvervsinfo med fordel benyttes til at få indsigt i lokale forhold og forskelle, så længe at data ikke aggregeres og værdierne ikke sammenholdes med de mere verificerede erhvervsstatistikker.
 
