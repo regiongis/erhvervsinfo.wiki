@@ -113,5 +113,5 @@ Nu er alle data genindlæst, og de holdes opdaterede ved at køre funktionerne "
 Der opsat cronjob på Ballerups GIS server som to gange om måneden kører [update funktionen](https://github.com/regiongis/erhvervsinfo/blob/master/historik/update_tables_function_prod.sql) så historikken for CVR produktionsenheder dannes. Følgende kommando bruges i crontab:
 
 ```bash
-0 6 2,16 * * psql -h drayton.mapcentia.com -p 5432 -d ballerup -U gc2 -c "SELECT cvr.update_tables_prod();"
+0 6 2,16 * * psql -h drayton.mapcentia.com -p 5432 -d database -U user -c "SELECT cvr.update_tables_prod();"
 ```
