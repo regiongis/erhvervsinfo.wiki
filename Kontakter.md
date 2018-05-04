@@ -26,3 +26,4 @@
 | Rødovre | Christian Helring Andersen | cn19928@rk.dk |
 | Rudersdal | Trine Louring | tnie@rudersdal.dk |
 | Odsherred | Heidi Bonde | hecbo@odsherred.dk |
+| Albertslund | Morten Aagaard | morten.aagaard@albertslund.dk |
