@@ -39,6 +39,13 @@ LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomhed
 Funktionen cvr.update_tables_prod() er sat op til at køre automatisk to gange om måneden via et cronjob. På sigt skal de to øvrige funktioner, cvr.update_tables_fad() og cvr.update_tables_jur() sættes op til også at blive kørt automatisk. 
 
 
+## Indføring af ændringer i update_tables-funktioner
+
+De tre funktioner til at opdatere tabellerne, cvr.update_tables_prod(), cvr.update_tables_fad() og cvr.update_tables_jur(), ændres nemmes ved at ændre i funktionerne direkte på serveren. Her er det vigtigt, at der i funktionens øverste linje tilføjes et "cvr." efter "CREATE FUNCTION" og foran funktionens navn. På denne måde ændres funktionen inde i skemaet "cvr" på serveren, og hvis ikke "cvr." tilføjes til funktionens navn oprettet i stedet en ny funktion i skemaet "public" på serveren. 
+
+Efter man har lavet ændringer i funktionen bør funktionen på denne github opdateres. 
+
+
 ## Opbygning af database med historik for erhvervsdata
 
 Databasen er baseret på udtræk af LIFA's data, som er tilføjet historiske data fra Erhvervsstyrelsen. Der hentes automatisk et dump af LIFA's data cirka en gang om måneden. Det første af disse dumps udgør "kernen" i databasen, idet det er basis for en stamtabel, hvortil tabeller med historik er knyttet. Ud fra LIFAs data genereres således stamtabel, som er et øjebliksbillede af virksomhederne. Databasen består derudover af yderligere én tabel for hver attribut, der genereres historik for, hvilket vil sige adresser, hovedbranche og antal ansatte (år og kvartal). 
