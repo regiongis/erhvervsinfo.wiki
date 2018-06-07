@@ -41,7 +41,7 @@ Funktionen cvr.update_tables_prod() er sat op til at køre automatisk to gange o
 
 ## Indføring af ændringer i update_tables-funktioner
 
-De tre funktioner til at opdatere tabellerne, cvr.update_tables_prod(), cvr.update_tables_fad() og cvr.update_tables_jur(), ændres nemmes ved at ændre i funktionerne direkte på serveren. Her er det vigtigt, at der i funktionens øverste linje tilføjes et "cvr." efter "CREATE FUNCTION" og foran funktionens navn. På denne måde ændres funktionen inde i skemaet "cvr" på serveren, og hvis ikke "cvr." tilføjes til funktionens navn oprettet i stedet en ny funktion i skemaet "public" på serveren. 
+De tre funktioner til at opdatere tabellerne, cvr.update_tables_prod(), cvr.update_tables_fad() og cvr.update_tables_jur(), ændres nemmest ved at ændre i funktionerne direkte på serveren. Her er det vigtigt, at der i funktionens øverste linje tilføjes et "cvr." efter "CREATE FUNCTION" og foran funktionens navn. På denne måde ændres funktionen inde i skemaet "cvr" på serveren. Hvis ikke dette gøres vil der i stedet blive oprettet en ny funktion i skemaet "public" på serveren. 
 
 Efter man har lavet ændringer i funktionen bør funktionen på denne github opdateres. 
 
