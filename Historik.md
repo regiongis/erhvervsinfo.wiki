@@ -1,6 +1,6 @@
 # Dokumentation af historik på erhvervsdata
 
-Formålet med at rekvirere historiske erhvervsdata er at danne et overblik over erhvervslivets udvikling bagudrettet. De historiske data omfatter virksomhedernes adresser, hovedbranche og antal ansatte (år og kvartal) for produktionsenheder (p-numre), juridiske enheder (cvr-numre) og fuldt ansvarlige deltagere (deltagernumre).  
+Formålet med at rekvirere historiske erhvervsdata er at danne et overblik over erhvervslivets udvikling bagudrettet. De historiske data omfatter virksomhedernes adresser, hovedbranche og antal ansatte (år og kvartal) for produktionsenheder (p-numre) og juridiske enheder (cvr-numre). På databasen ligger tillige en tabel for de nuværende FAD, fuldt ansvarlige deltagere (deltagernumre). Der dannes ikke historik for sidstnævnte tabel.   
 
 Selve rammen for projektet og tilvejebringelsen af de historiske erhvervsdata er beskrevet [her](https://github.com/regiongis/erhvervsdata/blob/master/historik/Dokumentation%20af%20historik.pdf).
 
@@ -34,9 +34,9 @@ Dette script skal kun køres en gang, så ligger alle historiske data i database
 
 
 ## Data fra løbende dumps af LIFA's database
-LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og p-enheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database, som kan sammensættes, hvilket over tid genererer historik for det faktiske antal ansatte. Hver gang der er lavet et nyt dump køres funktionerne cvr.update_tables(), cvr.update_tables_jur() og cvr.update_tables_fad() for at opdaterede respektive tabeller og materialized views. Funktionernes script findes på [update_tables_function_prod.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function_prod.sql), [update_tables_function_jur.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function_jur.sql), [update_tables_function_fad.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function_fad.sql). 
+LIFA's database indeholder det aktuelle og præcise antal ansatte for virksomheder og p-enheder (i modsætning til system-til-system adgangen, der kun indeholder antal ansatte inddelt i intervaller), men det er ikke muligt at få en historik på disse data. Derfor bliver der i øjeblikket foretaget løbende dumps af LIFA's database, som kan sammensættes, hvilket over tid genererer historik for det faktiske antal ansatte. Hver gang der er lavet et nyt dump køres funktionerne cvr.update_tables_prod(), cvr.update_tables_jur() og cvr.update_tables_fad() for at opdatere de respektive tabeller og materialized views. Funktionernes script findes på [update_tables_prod.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function_prod.sql), [update_tables_jur.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function_jur.sql), [update_tables_fad.sql](https://github.com/regiongis/erhvervsdata/blob/master/historik/update_tables_function_fad.sql). 
 
-Funktionerne kan sættes op til at blive kørt automatisk en gang i måneden eller hver gang et nyt dump lægges i databasen. 
+Funktionen cvr.update_tables_prod() er sat op til at køre automatisk to gange om måneden via et cronjob. På sigt skal de to øvrige funktioner, cvr.update_tables_fad() og cvr.update_tables_jur() sættes op til også at blive kørt automatisk. 
 
 
 ## Opbygning af database med historik for erhvervsdata
@@ -97,20 +97,20 @@ Det skal understreges, at det er **meget vigtigt** ikke at komme til at droppe e
 
 Hvis man sletter historik-tabellerne skal man oprette dem igen, det gøres ved at køre de tre scripts "create_tables_prod.sql", "create_tables_jur.sql" og "create_tables_fad.sql", som vi linker til ovenfor og som findes som filer på nærværende GitHub. Vil man ændre i tabellernes struktur, så er det i disse scripts, man skal skrive ændringerne. Scriptene opretter stamtabellerne og de respektive historik-tabeller. 
 
-Efter scriptene er kørt skal man genindlæse data fra datadumps til stamtabellerne og historik-tabellen. Dette gøres med scriptene "update_tables_prod.sql", "update_tables_jur.sql" og "update_tables_fad.sql". Bemærk, at disse scripts findes i to udgaver, hhv. "update_tables_\*.sql" og "update_tables_function_\*.sql". Når man genindlæser data på ny er det nemmest at bruge førstnævnte, dvs. scriptet, som ikke har "function" i sit navn. 
+Efter scriptene er kørt skal man genindlæse data fra datadumps til stamtabellerne og historik-tabellen. Dette gøres med scriptene "update_tables_prod.sql", "update_tables_jur.sql" og "update_tables_fad.sql". 
 
 Når man kører et script for at genindlæse data skal man manuelt ændre de datoer, som man indlæser, så man først indlæser den ældste dato, derpå den næstældste og så videre. Det gør man for at sikre, at alle p-numre, juridiske enheder og deltagere læses med i historikken. Nogle p-numre har eksempelvis et kort liv i kun én måned, og dem ønsker vi stadig skal indgå i databasen. 
 
-Datoerne skal ændres to steder. Når man sætter datoen til den ældste dato gøres det i scriptet "update_tables_prod.sql" i linjerne 109 og 229, hvor man fjerner "--" i begge linjer. Derpå kører man hele scriptet. Når det har kørt færdigt efter noget minutter, så tilføjer man igen "--" til linjerne 109 og 219, og fjerner dem fra linjerne 110 og 230, og kører hele scriptet igen - og så fremdeles. Det gøres, indtil man har været alle datoerne igennem, som findes i dump data. Processen er den samme for de to scripts "update_tables_jur.sql" og "update_tables_fad.sql". En oversigt over datoerne i dump data for produktionsenhederne kan findes med querien:
+Datoerne skal ændres to steder. Når man sætter datoen til den ældste dato gøres det i scriptet "update_tables_prod.sql" i linjerne 111 og 221, hvor man fjerner "--" i begge linjer, og i stedet kommenterer man linjerne 115 og 225 ud (dem, der ellers vælger den seneste dato). Derpå kører man hele scriptet. Når det har kørt færdigt efter noget minutter, så tilføjer man igen "--" til linjerne 111 og 221, og fjerner dem fra linjerne 112 og 222, og kører hele scriptet igen - og så fremdeles. Det gøres, indtil man har været alle datoerne igennem, som findes i dump data. Denne iterative proces kan også løses ved at udvikle et loop. Processen er den samme for de to scripts "update_tables_jur.sql" og "update_tables_fad.sql". En oversigt over datoerne i dump data for produktionsenhederne kan findes med querien:
 
 SELECT COUNT(\*), indlaest_dato FROM cvr.cvr_prod_enhed_geo GROUP BY indlaest_dato;
 
 Når man har været alle datoerne igennem er alle data genindlæst i historiktabellerne. Derpå køres scriptet "materialized_view.sql" for at oprette de materialized views.
 
-Nu er alle data genindlæst, og de holdes opdaterede ved at køre funktionerne "update_tables_function_\*.sql", som dels genindlæser data fra den seneste dump dato og opdaterer de materialized views. Vil man ikke opdatere databasen med funktionen bruges blot scriptet "update_tables_\*.sql".
+Nu er alle data genindlæst, og de holdes opdaterede ved at køre funktionerne "update_tables_\*.sql", som dels genindlæser data fra den seneste dump dato og opdaterer de materialized views. 
 
 ## Cronjob for opdatering af historik tabeller
-Der opsat cronjob på Ballerups GIS server som to gange om måneden kører [update funktionen](https://github.com/regiongis/erhvervsinfo/blob/master/historik/update_tables_function_prod.sql) så historikken for CVR produktionsenheder dannes. Følgende kommando bruges i crontab:
+Der opsat cronjob på Ballerups GIS server som to gange om måneden kører funktionen [update_tables_prod](https://github.com/regiongis/erhvervsinfo/blob/master/historik/update_tables_prod.sql) så historikken for CVR produktionsenheder dannes. Følgende kommando bruges i crontab:
 
 ```bash
 0 6 2,16 * * psql -h drayton.mapcentia.com -p 5432 -d database -U user -c "SELECT cvr.update_tables_prod();"
