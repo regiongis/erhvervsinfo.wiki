@@ -15,7 +15,7 @@
 | Brøndby | Niels Drewes | niedr@brondby.dk |
 | Allerød | Henrik Ørum Svendsen | hesv@alleroed.dk |
 | Ringkøbing-Skjern | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
-| Lyngby-Taarbæk | Sendegeya Magloire | maglo@ltk.dk |
+| Lyngby-Taarbæk | Sophie Andersen | SOPAN@ltk.dk |
 | Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
 | GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
 | Herlev | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
