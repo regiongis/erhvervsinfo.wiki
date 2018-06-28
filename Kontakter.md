@@ -27,3 +27,5 @@
 | Rudersdal | Trine Louring | tnie@rudersdal.dk |
 | Odsherred | Heidi Bonde | hecbo@odsherred.dk |
 | Albertslund | Morten Aagaard | morten.aagaard@albertslund.dk |
+| Lolland |Jesper Larsen | jespl@lolland.dk |
+| Lolland |Stine Casmose Christiansen | stinc@lolland.dk |
