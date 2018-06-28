@@ -1,7 +1,7 @@
 # Arbejdsgruppe
 | Kommune | Navn | Mail |
 | --- | --- | --- |
-| Egedal | Daniel Árnason | daniel.arnason@egekom.dk |
+| Egedal | Daníel Örn Árnason | daniel.arnason@egekom.dk |
 | Gladsaxe | Pia Jakobsen | tmfpja@gladsaxe.dk |
 | Høje-Tåstrup | Per Boesen | perboes@htk.dk |
 | Ishøj | Henrik Hedelund | 9hh@ishoj.dk |
