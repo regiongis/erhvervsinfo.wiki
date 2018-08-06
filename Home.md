@@ -11,16 +11,16 @@ Portalen er udviklet i et open source-system, der kobler åbne og frie **CVR-dat
 
 ## Hvad kan løsningen anvendes til?
 
-Løsningen imødekommer en række muligheder og anvendelser:
+Inden brug af løsningen anbefales det at læse denne **[disclaimer](https://github.com/regiongis/erhvervsinfo/wiki/Disclaimer_CVR)**, da den aggregerede CVR-data skal behyttes med en vis varsomhed. Løsningen imødekommer dog en række betydelige muligheder og anvendelser:
 
-1. Visualisering af CVR data på kort. Det giver geografisk overblik over erhvervsstrukturen i
+1. Visualisering af CVR-data på kort. Det giver geografisk overblik over erhvervsstrukturen i
 den enkelte kommune eller på tværs af kommunerne. Den geografiske dimension giver
-også mulighed for udtræk af data med udgangspunkt i geografisk udvælgelse.
+også mulighed for udtræk af data med udgangspunkt i geografisk udvælgelse, som på sigt fx kunne være specifikke erhvervsområder.
 
 2. Løsningen giver adgang til viden om den enkelte virksomhed; antal medarbejdere,
 historik samt overblik over til- og fraflyttede virksomheder.
 
-3. Brugeren har mulighed for, selv at sammensætte forespørgsel i data eller anvende
+3. Brugeren har mulighed for selv at sammensætte forespørgsel i data eller anvende
 prædefinerede analyser til dataudtræk.
 Der er adgang til baggrundsdata, så brugeren kan tilgå information om de konkrete
 virksomheder bag; eksempelvis når der skal udsendes velkomstbreve til nye
@@ -36,11 +36,11 @@ forskellige bebyggelsestyper.
 En række kommuner i hovedstadområdet har i fællesskab udviklet løsningen: Gladsaxe,
 Høje-Taastrup, Ishøj, Egedal, Ballerup, Frederikssund, Furesø, Gribskov og Rødovre.
 Løsningen er udarbejdet af geodatamedarbejdere med involvering af medarbejdere
-indenfor erhvervsområdet. 
+indenfor erhvervsområdet.
 
 ## Hvad er omkostningerne?
 
-Løsningen er Open source og CVR data er gratis data. Da der ikke er en leverandør bag
+Løsningen er Open source og CVR-data er gratis data. Da der ikke er en leverandør bag
 løsningen, er vilkårene for det bedste udbytte, at man som bruger selv er opsøgende
 omkring at opnå viden om løsningens systemmæssige fundament, dokumentation og dialog
 i det faglige netværk omkring anvendelse og udvikling af løsningen. I den enkelte kommune
@@ -50,11 +50,8 @@ erhvervsenheden for at komme godt i gang.
 ## Hvorfor denne løsning?
 
 Der har ikke været adgang til et system, der giver et samlet dataoverblik over den enkelte
-kommunes erhvervssammensætning og branchestruktur på tværs af den samlede
-erhvervsdemografi og muliggør overordnede analyser af erhvervsudviklingen.
-Løsningen skulle gerne understøtte kommunernes arbejde med produktion af
-erhvervsstatistik, der – på månedlig basis – viser tendenser og udvikling på erhvervsområdet i
-kommunen.
+kommunes erhvervs- og branchestruktur. Erhvervsinfo kan tilbyde et hurtigt overblik over fx branchestrukturen i en kommune, men da løsningen er baseret på CVR skal man være påpasselig med at benytte den til overordnede analyser af erhvervsudviklingen. Læs mere **[her](https://github.com/regiongis/erhvervsinfo/wiki/Disclaimer_CVR)**.
+Omvendt kan løsningen hurtigt og på månedlig basis give et praj om lokale tendenser og udvikling i forhold til især nyetableringer/konkurser og til- og fraflytninger af virksomheder. Løsningen skulle gerne understøtte den kommunale erhvervsindsats.
 
 Portalen er et initiativ i regi af ”Greater Copenhagen”, hvor fælles erhvervsdata
 er et indsatspunkt i oplæg til fokuseret lokal erhvervsservice i Greater Copenhagen, der blev
@@ -66,17 +63,13 @@ Portalen kan anvendes frit af alle i kommunerne. Den kan anvendes både i den lo
 specialiserede erhvervsservice. Portalen er til brug for medarbejdere i kommunerne og
 virksomheder.
 
-Medarbejderne i den lokale og specialiserede erhvervsservice (herunder væksthusene,
-Copenhagen Capacity, EU kontorerne og klyngeaktører) vil med adgang til bedre
-erhvervsdata opnå styrket videngrundlag til det strategiske arbejde med erhvervsservice.
-
 ## Hvordan kommer jeg i gang med at anvende løsningen? 
 
 Du finder løsningen ved at dette **[Link](https://regiongis.github.io/erhvervsinfo/)**
 
 ## Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
 
-Dokumentation af løsning og datagrundlag er beskrevet i en Wki på internettet. Den
+Dokumentation af løsning og datagrundlag er beskrevet i en wiki på internettet. Den
 indeholder en række uddybende beskrivelser af teknisk karakter omkring database, services
 til udstilling af data, dataarkitektur og analyser. Denne information er primært målrettet
 geodatamedarbejdere og medarbejdere med teknisk interesse for system og data.
