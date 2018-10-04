@@ -22,3 +22,4 @@
 * [Dataarkitektur](https://github.com/regiongis/regionaldata/wiki/dataarkitektur)
 * [Analyser](https://github.com/regiongis/regionaldata/wiki/Analyser)
 * [Historik](https://github.com/regiongis/regionaldata/wiki/Historik)
+* [CVR-flyt](https://github.com/regiongis/regionaldata/wiki/CVR-flyt)
