@@ -23,8 +23,9 @@ Funktionen `flyt()` er baseret på data, som opdateres månedsvis. Det betyder, 
 
 Et eksempel kan være en virksomhed, som oprettes i Københavns Kommune d. 15. september, men flytter adresse til Ballerup Kommune d. 23. september. Denne virksomhed vil først indgå i databasen fra oktober, og her vil den fremgå som oprettet i Ballerup Kommune, da det er virksomhedens seneste adresse. Det er teknisk set upræcist. I alle praktiske henseender vil virksomheden dog ganske givet blive opfattet som nystartet i Ballerup Kommune. 
 
- 
+## Flyttefunktionens kode
 
+Koden til funktionen kan findes [her](https://github.com/regiongis/erhvervsinfo/blob/master/historik/flyt.sql). 
 
 
  
