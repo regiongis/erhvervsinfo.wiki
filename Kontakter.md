@@ -6,8 +6,8 @@
 | Høje-Tåstrup | Per Boesen | perboes@htk.dk |
 | Ishøj | Henrik Hedelund | 9hh@ishoj.dk |
 | GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
-| Ballerup | Anders Barfod | andb@balk.dk |
 | Ballerup | Lars Dalgaard | ldg@balk.dk |
+| Lyngby-Taarbæk | Sophie Andersen | SOPAN@ltk.dk |
 
 # Brugere
 | Kommune | Navn | Mail |
@@ -15,7 +15,6 @@
 | Brøndby | Niels Drewes | niedr@brondby.dk |
 | Allerød | Henrik Ørum Svendsen | hesv@alleroed.dk |
 | Ringkøbing-Skjern | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
-| Lyngby-Taarbæk | Sophie Andersen | SOPAN@ltk.dk |
 | Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
 | GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
 | Herlev | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
