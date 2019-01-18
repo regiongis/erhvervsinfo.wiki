@@ -13,7 +13,7 @@
 | Kommune | Navn | Mail |
 | --- | --- | --- |
 | Brøndby | Niels Drewes | niedr@brondby.dk |
-| Allerød | Henrik Ørum Svendsen | hesv@alleroed.dk |
+| Allerød | Henrik Ørum Svendsen | hesv@alleroed.dk | (stoppet i Allerød Kommune)
 | Ringkøbing-Skjern | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
 | Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
 | GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
