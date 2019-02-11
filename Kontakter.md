@@ -30,3 +30,4 @@
 | Lolland |Stine Casmose Christiansen | stinc@lolland.dk |
 | GeoØst |Laila Nissen | laila.nissen@gate21.dk |
 | Esbjerg |Per Mølsted Jørgensen | perjr@esbjergkommune.dk |
+| Kerteminde | Roman Varinsky | rhv@kerteminde.dk |
