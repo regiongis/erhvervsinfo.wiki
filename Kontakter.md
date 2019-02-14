@@ -31,3 +31,5 @@
 | GeoØst |Laila Nissen | laila.nissen@gate21.dk |
 | Esbjerg |Per Mølsted Jørgensen | perjr@esbjergkommune.dk |
 | Kerteminde | Roman Varinsky | rhv@kerteminde.dk |
+|Egedal | Jane Mortensen | Jane.Mortensen@egekom.dk |
+| Egedal | Thomas Frederiksen | Thomas.Frederiksen@egekom.dk |
