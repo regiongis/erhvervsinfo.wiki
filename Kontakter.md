@@ -33,3 +33,4 @@
 | Kerteminde | Roman Varinsky | rhv@kerteminde.dk |
 |Egedal | Jane Mortensen | Jane.Mortensen@egekom.dk |
 | Egedal | Thomas Frederiksen | Thomas.Frederiksen@egekom.dk |
+| Hvidovre | Lars Ellebjerg | vle@hvidovre.dk |
