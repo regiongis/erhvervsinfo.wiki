@@ -37,3 +37,5 @@
 | Gladsaxe | Oscar Wodschou Theilmann Mule | OSMULE@gladsaxe.dk |
 | Furesø | Kristoffer Wiwe | ksw1@furesoe.dk |
 | Greve | Svend Otto Ott | soo@greve.dk |
+| Odsherred | Heidi Christina Pétursóttir Bonde | hecbo@odsherred.dk |
+| Solrød | Jonas Dreves Glass | jdg@solrod.dk |
