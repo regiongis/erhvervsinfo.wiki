@@ -34,3 +34,6 @@
 |Egedal | Jane Mortensen | Jane.Mortensen@egekom.dk |
 | Egedal | Thomas Frederiksen | Thomas.Frederiksen@egekom.dk |
 | Hvidovre | Lars Ellebjerg | vle@hvidovre.dk |
+| Gladsaxe | Oscar Wodschou Theilmann Mule | OSMULE@gladsaxe.dk |
+| Furesø | Kristoffer Wiwe | ksw1@furesoe.dk |
+| Greve | Svend Otto Ott | soo@greve.dk |
