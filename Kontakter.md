@@ -39,3 +39,8 @@
 | Greve | Svend Otto Ott | soo@greve.dk |
 | Odsherred | Heidi Christina Pétursóttir Bonde | hecbo@odsherred.dk |
 | Solrød | Jonas Dreves Glass | jdg@solrod.dk |
+| Lyngby-Taarbæk | Hans Peter Hjerl | hanph@ltk.dk
+| Lyngby-Taarbæk | Arnaud Quéré | aqu@ltk.dk
+| Lyngby-Taarbæk | Nils Henriksen | nilsh@ætk.dk
+| Lyngby-Taarbæk | Pernille Roel Andersen Kalstrup | peand@ltk.dk
+| Lyngby-Taarbæk | Bo Guttmann | bog@ltk.dk
