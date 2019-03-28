@@ -47,4 +47,4 @@
 | Lyngby-Taarbæk | Lisbeth Hansen | lihan@ltk.dk
 | Lyngby-Taarbæk | Maj Britt Hansen | mje@ltk.dk
 | Lyngby-Taarbæk | Elin K. Andersen | eka@ltk.dk
-| Lyngby-Taarbæk | Vibeke Barketin | vibeb@ltk.dk
+| Lyngby-Taarbæk | Vibeke Barkentin | vibeb@ltk.dk
