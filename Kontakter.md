@@ -48,3 +48,6 @@
 | Lyngby-Taarbæk | Maj Britt Hansen | mje@ltk.dk
 | Lyngby-Taarbæk | Elin K. Andersen | eka@ltk.dk
 | Lyngby-Taarbæk | Vibeke Barkentin | vibeb@ltk.dk
+| Hillerød | Hanne N. Christensen | hnc@hillerod.dk |
+| Guldborgsund | Ole Dittmer Andersen | oda@guldborgsund.dk |
+| Ishøj | Felipe Hemmingsen | fehe@ishoj.dk |
