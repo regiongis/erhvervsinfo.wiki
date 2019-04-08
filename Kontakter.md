@@ -51,3 +51,4 @@
 | Hillerød kommune | Hanne N. Christensen | hnc@hillerod.dk |
 | Guldborgsund kommune | Ole Dittmer Andersen | oda@guldborgsund.dk |
 | Ishøj kommune | Felipe Hemmingsen | fehe@ishoj.dk |
+| Vejen Forsyning | Mogens Andersen | mogens@dinsortering.dk |
