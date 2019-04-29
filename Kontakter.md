@@ -52,3 +52,10 @@
 | Guldborgsund kommune | Ole Dittmer Andersen | oda@guldborgsund.dk |
 | Ishøj kommune | Felipe Hemmingsen | fehe@ishoj.dk |
 | Vejen Forsyning | Mogens Andersen | mogens@dinsortering.dk |
+| Haderslev kommune | Anne Grete Arendt Rasmussen | agar@haderslev.dk |
+| Morsø kommune | Lisbeth Laustsen | Lisbeth.Laustsen@morsoe.dk |
+| Silkeborg kommune | Per Hammerholt | PerThorup.Hammerholt@silkeborg.dk |
+| Randers kommune | Dorthe Bak Tøfting | Dorthe.Bak.Tofting@randers.dk |
+| Ringkøbing-Skjern kommune | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
+
+
