@@ -59,5 +59,6 @@
 | Ringkøbing-Skjern kommune | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
 | Skanderborg kommune | Mikael Leicht Danielsen | mikael.leicht.danielsen@skanderborg.dk |
 | Skive kommune | Jacob Fougstrup Nicolajsen | jfni@skivekommune.dk |
+| Hvidovre kommune | Karen Brehm Sørensen | kas@HVIDOVRE.DK |
 
 
