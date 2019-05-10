@@ -61,5 +61,6 @@
 | Skive kommune | Jacob Fougstrup Nicolajsen | jfni@skivekommune.dk |
 | Hvidovre kommune | Karen Brehm Sørensen | kas@HVIDOVRE.DK |
 | Favrskov kommune | Claus Moestrup | clmo@favrskov.dk |
+| Ringsted kommune | Bente Jongberg | BENJ@RINGSTED.DK |
 
 
