@@ -63,4 +63,5 @@
 | Favrskov kommune | Claus Moestrup | clmo@favrskov.dk |
 | Ringsted kommune | Bente Jongberg | BENJ@RINGSTED.DK |
 | Næstved kommune | Karina Nielsen | karni@naestved.dk |
-
+| Holbæk kommune | Pernille Adriane Olsen | peols@holb.dk |
+| Kalundborg kommune | Jacob Arpe | Jacob.Arpe@kalundborg.dk |
