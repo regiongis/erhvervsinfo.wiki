@@ -65,3 +65,4 @@
 | Næstved kommune | Karina Nielsen | karni@naestved.dk |
 | Holbæk kommune | Pernille Adriane Olsen | peols@holb.dk |
 | Kalundborg kommune | Jacob Arpe | Jacob.Arpe@kalundborg.dk |
+| Roskilde kommune | Ole Brask | Olebrask@roskilde.dk |
