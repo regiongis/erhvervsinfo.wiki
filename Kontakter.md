@@ -66,3 +66,4 @@
 | Holbæk kommune | Pernille Adriane Olsen | peols@holb.dk |
 | Kalundborg kommune | Jacob Arpe | Jacob.Arpe@kalundborg.dk |
 | Roskilde kommune | Ole Brask | Olebrask@roskilde.dk |
+| Halsnæs kommune | Michael Rigtrup | michr@halsnaes.dk |
