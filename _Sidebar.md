@@ -3,16 +3,13 @@
 * [Om løsningen](https://github.com/regiongis/regionaldata/wiki)
 * [Kontakter](https://github.com/regiongis/erhvervsinfo/wiki/Kontakter)
 * [Disclaimer](https://github.com/regiongis/erhvervsinfo/wiki/Disclaimer_CVR)  
-* ...
 
 ***
 
 ### Teknik
 **Løsninger**
 <br>
-* [Kibana](https://github.com/regiongis/regionaldata/wiki/kibana)
 * [PostGIS](https://github.com/regiongis/regionaldata/wiki/postgis)
-* [ElasticSearch](https://github.com/regiongis/regionaldata/wiki/elasticsearch)
 * [GeoCloud2](https://github.com/regiongis/regionaldata/wiki/geocloud2)
 
 **Data**
