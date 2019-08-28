@@ -26,11 +26,3 @@ Et eksempel kan være en virksomhed, som oprettes i Københavns Kommune d. 15. s
 ## Flyttefunktionens kode
 
 Koden til funktionen kan findes [her](https://github.com/regiongis/erhvervsinfo/blob/master/historik/flyt.sql). 
-
-
- 
-
-
-
-
- 
