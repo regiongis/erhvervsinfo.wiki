@@ -68,3 +68,4 @@
 | Roskilde kommune | Ole Brask | Olebrask@roskilde.dk |
 | Halsnæs kommune | Michael Rigtrup | michr@halsnaes.dk |
 | Hørsholm kommune | Steen Birkelund Pedersen | SBP@horsholm.dk |
+| Frederikshavn kommune | Thomas Brix Lyng | LYNG@frederikshavn.dk |
