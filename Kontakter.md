@@ -69,4 +69,4 @@
 | Halsnæs kommune | Michael Rigtrup | michr@halsnaes.dk |
 | Hørsholm kommune | Steen Birkelund Pedersen | SBP@horsholm.dk |
 | Frederikshavn kommune | Thomas Brix Lyng | LYNG@frederikshavn.dk |
-| Herning kommune | Torben Korgaard Hansen | torben.hansen@herning.dk |
+| Rudersdal kommune | Bjørn Engsig  | ensi@rudersdal.dk |
