@@ -8,6 +8,7 @@
 | GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
 | Lyngby-Taarbæk kommune | Sophie Andersen | SOPAN@ltk.dk |
+| Brøndby kommune | Niels Drewes | niedr@brondby.dk |
 | Høje-Tåstrup kommune | Heidi Zagari | heidizag@htk.dk |
 
 # Brugere
