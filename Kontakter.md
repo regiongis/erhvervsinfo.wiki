@@ -26,7 +26,6 @@
 | Ballerup kommune | Mette Bjørn-Andersen | mebj@balk.dk |
 | Rødovre kommune | Christian Helring Andersen | cn19928@rk.dk |
 | Rudersdal kommune | Trine Louring | tnie@rudersdal.dk |
-| Odsherred kommune | Heidi Bonde | hecbo@odsherred.dk |
 | Albertslund kommune | Morten Aagaard | morten.aagaard@albertslund.dk |
 | Lolland kommune |Jesper Larsen | jespl@lolland.dk |
 | Lolland kommune |Stine Casmose Christiansen | stinc@lolland.dk |
