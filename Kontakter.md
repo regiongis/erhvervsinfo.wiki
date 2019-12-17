@@ -32,7 +32,7 @@
 | GeoØst |Laila Nissen | laila.nissen@gate21.dk |
 | Esbjerg kommune |Per Mølsted Jørgensen | perjr@esbjergkommune.dk |
 | Kerteminde kommune | Roman Varinsky | rhv@kerteminde.dk |
-|Egedal kommune | Jane Mortensen | Jane.Mortensen@egekom.dk |
+| Egedal kommune | Jane Mortensen | Jane.Mortensen@egekom.dk |
 | Egedal kommune | Thomas Frederiksen | Thomas.Frederiksen@egekom.dk |
 | Hvidovre kommune | Lars Ellebjerg | vle@hvidovre.dk |
 | Gladsaxe kommune | Oscar Wodschou Theilmann Mule | OSMULE@gladsaxe.dk |
@@ -73,3 +73,4 @@
 | Rudersdal kommune | Bjørn Engsig  | ensi@rudersdal.dk |
 | Nyborg kommune | Stig Bøgh  | stb@nyborg.dk |
 | Nyborg kommune | Babak Djarahi | bdj@nyborg.dk |
+| Geontofte kommune | Rasmus Holm Jensen  | RAHJ@Gentofte.dk |
