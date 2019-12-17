@@ -73,4 +73,4 @@
 | Rudersdal kommune | Bjørn Engsig  | ensi@rudersdal.dk |
 | Nyborg kommune | Stig Bøgh  | stb@nyborg.dk |
 | Nyborg kommune | Babak Djarahi | bdj@nyborg.dk |
-| Geontofte kommune | Rasmus Holm Jensen  | RAHJ@Gentofte.dk |
+| Gentofte kommune | Rasmus Holm Jensen  | RAHJ@Gentofte.dk |
