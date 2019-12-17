@@ -71,3 +71,5 @@
 | Hørsholm kommune | Steen Birkelund Pedersen | SBP@horsholm.dk |
 | Frederikshavn kommune | Thomas Brix Lyng | LYNG@frederikshavn.dk |
 | Rudersdal kommune | Bjørn Engsig  | ensi@rudersdal.dk |
+| Nyborg kommune | Stig Bøgh  | stb@nyborg.dk |
+| Nyborg kommune | Babak Djarahi | bdj@nyborg.dk |
