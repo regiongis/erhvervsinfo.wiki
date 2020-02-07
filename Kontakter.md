@@ -1,10 +1,6 @@
 # Arbejdsgruppe
 | Organisation | Navn | Mail |
 | --- | --- | --- |
-| Slagelse kommune | Daníel Örn Árnason |  |
-| Gladsaxe kommune | Pia Jakobsen | tmfpja@gladsaxe.dk |
-| Høje-Tåstrup kommune | Per Boesen | perboes@htk.dk |
-| Ishøj kommune | Henrik Hedelund | 9hh@ishoj.dk |
 | GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
 | Lyngby-Taarbæk kommune | Sophie Andersen | SOPAN@ltk.dk |
