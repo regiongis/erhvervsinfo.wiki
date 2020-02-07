@@ -74,3 +74,4 @@
 | Nyborg kommune | Stig Bøgh  | stb@nyborg.dk |
 | Nyborg kommune | Babak Djarahi | bdj@nyborg.dk |
 | Gentofte kommune | Rasmus Holm Jensen  | RAHJ@Gentofte.dk |
+| Haderslev kommune | Dorthe Kring Jensen  | dokjJ@haderslev.dk |
