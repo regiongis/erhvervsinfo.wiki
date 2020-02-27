@@ -3,7 +3,7 @@ Her kan du læse mere om det fælles kommunale samarbejde i Region Hovedstaden o
 
 ## Overblik og introduktion til muligheder og anvendelse
 
-![](https://www.elastic.co/assets/bltd813198e87d94819/Screen-Shot-2014-12-15-at-12.28.30-PM.png)
+![](http://www2.htk.dk/Extern/CVR/cvr-flyt.png)
 
 ## Hvad er Erhvervsinfo portalen?
 
