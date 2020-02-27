@@ -65,7 +65,7 @@ virksomheder.
 
 ## Hvordan kommer jeg i gang med at anvende løsningen? 
 
-Du finder løsningen ved at dette **[Link](https://regiongis.github.io/erhvervsinfo/)**
+Du finder løsningen ved at dette **[Link](https://regiongis.github.io/cvrflyt/)**
 
 ## Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
 
