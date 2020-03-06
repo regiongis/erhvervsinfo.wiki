@@ -2,7 +2,7 @@
 | Organisation | Navn | Mail |
 | --- | --- | --- |
 | GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
-| GeoFYN | Jesper Gaardboe Jensen | jgj@geofyn.dk |
+| GeoFyn | Jesper Gaardboe Jensen | jgj@geofyn.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
 | Lyngby-Taarbæk kommune | Sophie Andersen | SOPAN@ltk.dk |
 | Brøndby kommune | Niels Drewes | niedr@brondby.dk |
