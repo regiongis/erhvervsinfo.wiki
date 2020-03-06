@@ -1,5 +1,5 @@
 # Arbejdsgruppe
-| Organisation | Navn | Mail |
+| Organisation | Navn | Mail | roller |
 | --- | --- | --- |
 | GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
 | GeoFyn | Jesper Gaardboe Jensen | jgj@geofyn.dk |
