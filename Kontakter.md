@@ -1,6 +1,6 @@
 # Arbejdsgruppe
 | Organisation | Navn | Mail |
-| --- | --- | --- |--- |
+| --- | --- | --- |
 | GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
 | GeoFyn | Jesper Gaardboe Jensen | jgj@geofyn.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
