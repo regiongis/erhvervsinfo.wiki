@@ -73,3 +73,4 @@
 | Gentofte kommune | Rasmus Holm Jensen  | RAHJ@Gentofte.dk |
 | Haderslev kommune | Dorthe Kring Jensen  | dokjJ@haderslev.dk |
 | Åbenrå kommune | Peter Nicolaisen  | pnico@aabenraa.dk |
+| Tønder kommune | Dietmar Richter | dr3@toender.dk | 
