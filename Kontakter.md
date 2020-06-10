@@ -79,3 +79,10 @@
 | Haderslev kommune | Dorthe Kring Jensen  | dokjJ@haderslev.dk |
 | Åbenrå kommune | Peter Nicolaisen  | pnico@aabenraa.dk |
 | Tønder kommune | Dietmar Richter | dr3@toender.dk | 
+| Helsingør kommune | Henrik Weiss | hwe25@helsingor.dk |
+| Helsingør kommune | Kamilla Kristensen | kkr05@helsingor.dk |
+| Helsingør kommune | Daniel Sauer Petersen | dsp05@helsingor.dk |
+| Helsingør kommune | Dennis Larsen | dla02@helsingor.dk |
+| Helsingør kommune | Birgit Johns Nielsen | bjn55@helsingor.dk |
+| Helsingør kommune | Ronald Jamborg Hansen | rha11@helsingor.dk |
+| Helsingør kommune | Helle Haubro  | hha12@helsingor.dk |
