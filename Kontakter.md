@@ -70,6 +70,11 @@
 | Rudersdal kommune | Bjørn Engsig  | ensi@rudersdal.dk |
 | Nyborg kommune | Stig Bøgh  | stb@nyborg.dk |
 | Nyborg kommune | Babak Djarahi | bdj@nyborg.dk |
+| Nyborg kommune | Elisabeth Oxenbøll Sørensen | elos@nyborg.dk |
+| Nyborg kommune | Tom Rosendahl Larsen | trl@nyborg.dk |
+| Nyborg kommune | Lars Kildested | lgk@nyborg.dk |
+| Nyborg kommune | Eva Stokvad | est@nyborg.dk |
+| Nyborg kommune | Per Jürgensen | pju@nyborg.dk |
 | Gentofte kommune | Rasmus Holm Jensen  | RAHJ@Gentofte.dk |
 | Haderslev kommune | Dorthe Kring Jensen  | dokjJ@haderslev.dk |
 | Åbenrå kommune | Peter Nicolaisen  | pnico@aabenraa.dk |
