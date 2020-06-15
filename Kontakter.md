@@ -86,3 +86,5 @@
 | Helsingør kommune | Birgit Johns Nielsen | bjn55@helsingor.dk |
 | Helsingør kommune | Ronald Jamborg Hansen | rha11@helsingor.dk |
 | Helsingør kommune | Helle Haubro  | hha12@helsingor.dk |
+| Holbæk kommune | Lotte Søndergaard Møller | lotsm@holb.dk |
+ 
