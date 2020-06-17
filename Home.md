@@ -67,7 +67,7 @@ virksomheder.
 
 Du finder løsningen ved at dette **[Link](https://regiongis.github.io/cvrflyt/)**
 og her finder du en vejledning ["Kom godt i gang".](https://albertslund-my.sharepoint.com/:f:/g/personal/lgz_gate21_dk/Euk0N8aa7wFGkSI3CJHsNTUBDjqpTIHLvLEAv_jMjmaKUQ?e=3jfXqZ)
-Har du ønsker og gode ideer til hvordan løsningen kan forbedres, så klik på linket [udviklingsønsker](https://albertslund-my.sharepoint.com/:f:/g/personal/nsy_gate21_dk/EqEherQCKT9IijvLABGPFt8BuAe9U3pnza-HgFPJj8He9Q?e=fIxTDE) 
+Har du ønsker og gode ideer til hvordan løsningen kan forbedres, så klik på dette [link](https://albertslund-my.sharepoint.com/:f:/g/personal/nsy_gate21_dk/EqEherQCKT9IijvLABGPFt8BuAe9U3pnza-HgFPJj8He9Q?e=fIxTDE)
 
 ## Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
 
