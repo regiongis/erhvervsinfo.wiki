@@ -5,6 +5,12 @@ Her kan du læse mere om det fælles kommunale samarbejde i Region Hovedstaden o
 
 ![](http://www2.htk.dk/CVR/cvr-flyt.png)
 
+## Hvordan kommer jeg i gang med at anvende løsningen? 
+
+Du finder løsningen ved at dette **[Link](https://regiongis.github.io/cvrflyt/)**
+og her finder du en vejledning ["Kom godt i gang".](https://albertslund-my.sharepoint.com/:f:/g/personal/lgz_gate21_dk/Euk0N8aa7wFGkSI3CJHsNTUBDjqpTIHLvLEAv_jMjmaKUQ?e=3jfXqZ)
+Har du ønsker og gode ideer til hvordan løsningen kan forbedres, så klik på dette [Link](https://albertslund-my.sharepoint.com/:f:/g/personal/nsy_gate21_dk/EqEherQCKT9IijvLABGPFt8BuAe9U3pnza-HgFPJj8He9Q?e=fIxTDE).
+
 ## Hvad er Erhvervsinfo portalen?
 
 Portalen er udviklet i et open source-system, der kobler åbne og frie **CVR-data** med andre relevante datasæt, så man brugervenligt kan se og trække oplysninger om et områdes erhvervssammensætning og branchestruktur. 
@@ -62,12 +68,6 @@ vedtaget af KKR Hovedstaden og Sjælland i september 2016.
 Portalen kan anvendes frit af alle i kommunerne. Den kan anvendes både i den lokale og
 specialiserede erhvervsservice. Portalen er til brug for medarbejdere i kommunerne og
 virksomheder.
-
-## Hvordan kommer jeg i gang med at anvende løsningen? 
-
-Du finder løsningen ved at dette **[Link](https://regiongis.github.io/cvrflyt/)**
-og her finder du en vejledning ["Kom godt i gang".](https://albertslund-my.sharepoint.com/:f:/g/personal/lgz_gate21_dk/Euk0N8aa7wFGkSI3CJHsNTUBDjqpTIHLvLEAv_jMjmaKUQ?e=3jfXqZ)
-Har du ønsker og gode ideer til hvordan løsningen kan forbedres, så klik på dette [Link](https://albertslund-my.sharepoint.com/:f:/g/personal/nsy_gate21_dk/EqEherQCKT9IijvLABGPFt8BuAe9U3pnza-HgFPJj8He9Q?e=fIxTDE).
 
 ## Hvor finder jeg beskrivelse og dokumentation? Hvor finder jeg beskrivelse og dokumentation?
 
