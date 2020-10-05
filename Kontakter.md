@@ -1,7 +1,7 @@
 # Arbejdsgruppe
 | Organisation | Navn | Mail |
 | --- | --- | --- |
-| GeoØst | Laila Nissen | Laila.Nissen@gate21.dk |
+| GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk@gate21.dk |
 | GeoFyn | Jesper Gaardboe Jensen | jgj@geofyn.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
 | Lyngby-Taarbæk kommune | Sophie Andersen | SOPAN@ltk.dk |
