@@ -13,8 +13,6 @@
 | Brøndby kommune | Niels Drewes | niedr@brondby.dk |
 | Allerød kommune | Henrik Ørum Svendsen | hesv@alleroed.dk | (stoppet i Allerød Kommune)
 | Ringkøbing-Skjern kommune | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
-| Væksthus Sjælland | Jon Toft Jensen | jtj@vhsj.dk |
-| GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk |
 | Herlev kommune | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
 | Odense kommune | Peter Jørgensen | pejge@odense.dk |
 | Gribskov kommune | Hans Henrik Stiboldt Truelsen | hhstr@gribskov.dk |
