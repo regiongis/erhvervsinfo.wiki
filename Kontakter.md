@@ -11,7 +11,6 @@
 | Organisation | Navn | Mail |
 | --- | --- | --- |
 | Brøndby kommune | Niels Drewes | niedr@brondby.dk |
-| Allerød kommune | Henrik Ørum Svendsen | hesv@alleroed.dk | (stoppet i Allerød Kommune)
 | Ringkøbing-Skjern kommune | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
 | Herlev kommune | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
 | Odense kommune | Peter Jørgensen | pejge@odense.dk |
