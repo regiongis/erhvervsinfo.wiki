@@ -2,8 +2,8 @@
 | Organisation | Navn | Mail |
 | --- | --- | --- |
 | GeoØst | Niels Skov Jensen | niels.skov.jensen@gate21.dk@gate21.dk |
-| Høje-Tåstrup kommune | Heidi Zagari | heidizag@htk.dk |
 | GeoFyn | Jesper Gaardboe Jensen | jgj@geofyn.dk |
+| Høje-Tåstrup kommune | Heidi Zagari | heidizag@htk.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
 | Brøndby kommune | Niels Drewes | niedr@brondby.dk |
 
