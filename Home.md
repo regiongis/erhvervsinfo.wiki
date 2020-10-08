@@ -42,7 +42,7 @@ forskellige bebyggelsestyper.
 En række kommuner i hovedstadområdet har i fællesskab udviklet løsningen: Gladsaxe,
 Høje-Taastrup, Ishøj, Egedal, Lyngby-Taarbæk, Brøndby, Ballerup, Frederikssund, Furesø, Gribskov og Rødovre.
 Løsningen er udarbejdet af geodatamedarbejdere med involvering af medarbejdere
-indenfor erhvervsområdet.
+indenfor erhvervsområdet. Siden 2019 har de fynske kommuner gennem geodatasamarbejdet Geo Fyn deltaget i projektet.
 
 ## Hvad er omkostningerne?
 
