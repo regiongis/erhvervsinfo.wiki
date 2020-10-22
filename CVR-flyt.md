@@ -1,6 +1,3 @@
-# Vejledninger
-Her ligger vejledninger i hvordan man....
-
 # Dokumentation for CVR-flyt 
 
 På baggrund af data om danske virksomheder er det muligt at identificere og analysere virksomhedernes flyttemønstre. Det gøres med funktionen `flyt()`, hvis funktion og begrænsninger dokumenteres her. 
