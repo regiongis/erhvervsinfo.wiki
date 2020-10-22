@@ -1,5 +1,5 @@
 # Vejledninger
-Her ligger dvejledninger i nhvordan man....
+Her ligger vejledninger i hvordan man....
 
 # Dokumentation for CVR-flyt 
 
