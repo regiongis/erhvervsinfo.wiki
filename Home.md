@@ -17,7 +17,7 @@ Portalen er udviklet i et open source-system, der kobler åbne og frie **CVR-dat
 
 ## Hvad kan løsningen anvendes til?
 
-Inden brug af løsningen anbefales det at læse denne **[disclaimer](https://github.com/regiongis/erhvervsinfo/wiki/Disclaimer_CVR)**, da den aggregerede CVR-data skal behyttes med en vis varsomhed. Løsningen imødekommer dog en række betydelige muligheder og anvendelser:
+Inden brug af løsningen anbefales det at læse denne **[disclaimer](https://github.com/regiongis/erhvervsinfo/wiki/Disclaimer_CVR)**, da den aggregerede CVR-data skal benyttes med en vis varsomhed. Løsningen imødekommer dog en række betydelige muligheder og anvendelser:
 
 1. Visualisering af CVR-data på kort. Det giver geografisk overblik over erhvervsstrukturen i
 den enkelte kommune eller på tværs af kommunerne. Den geografiske dimension giver
