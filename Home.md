@@ -8,7 +8,7 @@ Her kan du læse mere om det fælles kommunale samarbejde i Region Hovedstaden o
 ## Hvordan kommer jeg i gang med at anvende løsningen? 
 
 Du finder løsningen ved at klikke på dette **[Link](https://regiongis.github.io/cvrflyt/)**
-og her finder du en vejledning ["Kom godt i gang".](https://albertslund-my.sharepoint.com/:f:/g/personal/lgz_gate21_dk/Euk0N8aa7wFGkSI3CJHsNTUBDjqpTIHLvLEAv_jMjmaKUQ?e=3jfXqZ)
+og her finder du en vejledning ["Kom godt i gang".](http://www2.htk.dk/Teknik_og_miljoecenter/Erhvervsinfo/)
 Har du ønsker og gode ideer til hvordan løsningen kan forbedres, så klik på dette [Link](https://albertslund-my.sharepoint.com/:f:/g/personal/nsy_gate21_dk/EqEherQCKT9IijvLABGPFt8BuAe9U3pnza-HgFPJj8He9Q?e=fIxTDE).
 
 ## Hvad er Erhvervsinfo portalen?
