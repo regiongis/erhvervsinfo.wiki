@@ -93,5 +93,3 @@ Den fælles fokuseret erhvervsindsats i ”Greater Copenhagen”.
 * [GeoCloud2](https://github.com/regiongis/regionaldata/wiki/geocloud2)
 * [Datakonvertering](https://github.com/regiongis/regionaldata/wiki/datakonvertering)
 
-### Ønsker til udvikling
-Vi bruger [Trello](https://trello.com/b/OP0ZqCmd/erhvervsdata)
