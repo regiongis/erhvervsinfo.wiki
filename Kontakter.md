@@ -15,7 +15,6 @@
 | Herlev kommune | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
 | Odense kommune | Peter Jørgensen | pejge@odense.dk |
 | Gribskov kommune | Hans Henrik Stiboldt Truelsen | hhstr@gribskov.dk |
-| Ballerup kommune | Sune Kaspar Testrup-Friis | sunt@balk.dk |
 | Ballerup kommune | Mette Bjørn-Andersen | mebj@balk.dk |
 | Rødovre kommune | Christian Helring Andersen | cn19928@rk.dk |
 | Rudersdal kommune | Trine Louring | tnie@rudersdal.dk |
