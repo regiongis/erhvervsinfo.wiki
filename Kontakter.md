@@ -5,12 +5,10 @@
 | GeoFyn | Jesper Gaardboe Jensen | jgj@geofyn.dk |
 | Høje-Tåstrup kommune | Heidi Zagari | heidizag@htk.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
-| Brøndby kommune | Niels Drewes | niedr@brondby.dk |
 
 # Brugere
 | Organisation | Navn | Mail |
 | --- | --- | --- |
-| Brøndby kommune | Niels Drewes | niedr@brondby.dk |
 | Ringkøbing-Skjern kommune | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
 | Herlev kommune | Jette Hinrichs | Jette.Hinrichs@herlev.dk |
 | Odense kommune | Peter Jørgensen | pejge@odense.dk |
