@@ -41,7 +41,6 @@
 | Haderslev kommune | Anne Grete Arendt Rasmussen | agar@haderslev.dk |
 | Morsø kommune | Lisbeth Laustsen | Lisbeth.Laustsen@morsoe.dk |
 | Silkeborg kommune | Per Hammerholt | PerThorup.Hammerholt@silkeborg.dk |
-| Randers kommune | Dorthe Bak Tøfting | Dorthe.Bak.Tofting@randers.dk |
 | Ringkøbing-Skjern kommune | Anne-Marie Gintberg | anne-marie.gintberg@rksk.dk |
 | Skanderborg kommune | Mikael Leicht Danielsen | mikael.leicht.danielsen@skanderborg.dk |
 | Skive kommune | Jacob Fougstrup Nicolajsen | jfni@skivekommune.dk |
