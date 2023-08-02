@@ -2,7 +2,7 @@
 | Organisation | Navn | Mail |
 | --- | --- | --- |
 | GeoØst | Anne Ulriksen Dybkjær | anne.ulriksen.dybkjaer@gate21.dk |
-| GeoFyn | Jesper Gaardboe Jensen | jgj@geofyn.dk |
+| ErhvervshusFyn | Jesper Gaardboe Jensen | jgje@erhvervshusfyn.dk |
 | Høje-Tåstrup kommune | Heidi Zagari | heidizag@htk.dk |
 | Ballerup kommune | Lars Dalgaard | ldg@balk.dk |
 
