@@ -16,20 +16,15 @@
 | Ballerup kommune | Mette Bjørn-Andersen | mebj@balk.dk |
 | Rødovre kommune | Christian Helring Andersen | cn19928@rk.dk |
 | Rudersdal kommune | Trine Louring | tnie@rudersdal.dk |
-| Albertslund kommune | Morten Aagaard | morten.aagaard@albertslund.dk |
 | Lolland kommune |Jesper Larsen | jespl@lolland.dk |
 | Lolland kommune |Stine Casmose Christiansen | stinc@lolland.dk |
-| GeoØst |Laila Nissen | laila.nissen@gate21.dk |
 | Esbjerg kommune |Per Mølsted Jørgensen | perjr@esbjergkommune.dk |
-| Kerteminde kommune | Roman Varinsky | rhv@kerteminde.dk |
 | Egedal kommune | Jane Mortensen | Jane.Mortensen@egekom.dk |
 | Egedal kommune | Thomas Frederiksen | Thomas.Frederiksen@egekom.dk |
 | Hvidovre kommune | Lars Ellebjerg | vle@hvidovre.dk |
-| Gladsaxe kommune | Oscar Wodschou Theilmann Mule | OSMULE@gladsaxe.dk |
+| Gladsaxe kommune | Jeanne Hellesø Jensen | jemahe@gladsaxe.dk |
 | Furesø kommune | Kristoffer Wiwe | ksw1@furesoe.dk |
 | Greve kommune | Svend Otto Ott | soo@greve.dk |
-| Odsherred kommune | Heidi Christina Pétursóttir Bonde | hecbo@odsherred.dk |
-| Solrød kommune | Jonas Dreves Glass | jdg@solrod.dk |
 | Lyngby-Taarbæk kommune | Hans Peter Hjerl | hanph@ltk.dk
 | Lyngby-Taarbæk kommune | Arnaud Quéré | aqu@ltk.dk
 | Lyngby-Taarbæk kommune | Nils Henriksen | nilsh@ltk.dk
@@ -41,7 +36,7 @@
 | Lyngby-Taarbæk kommune | Vibeke Barkentin | vibeb@ltk.dk
 | Hillerød kommune | Hanne N. Christensen | hnc@hillerod.dk |
 | Guldborgsund kommune | Ole Dittmer Andersen | oda@guldborgsund.dk |
-| Ishøj kommune | Felipe Hemmingsen | fehe@ishoj.dk |
+| Ishøj kommune | Tino Kastbjerg Stigsen | tinos@ishoj.dk |
 | Vejen Forsyning | Mogens Andersen | mogens@dinsortering.dk |
 | Haderslev kommune | Anne Grete Arendt Rasmussen | agar@haderslev.dk |
 | Morsø kommune | Lisbeth Laustsen | Lisbeth.Laustsen@morsoe.dk |
